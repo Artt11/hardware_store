@@ -9,16 +9,26 @@ double submission (the cart row is locked and emptied in the same transaction).
 import uuid
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, Header, HTTPException, Query, Response, status
+from fastapi import APIRouter, BackgroundTasks, Depends, Header, HTTPException, Query, Response, status
 from fastapi.responses import JSONResponse
 
 from app.api.deps import CurrentUser, DbSession, OptionalUser
 from app.core.config import settings
 from app.core.middleware import SESSION_TOKEN_HEADER, rate_limit
-from app.schemas.commerce import CartView, CheckoutRequest, OrderDetail, OrderPage, SetQuantityRequest
+from app.schemas.commerce import (
+    CancelRequest,
+    CartView,
+    CheckoutOptions,
+    CheckoutRequest,
+    OrderDetail,
+    OrderPage,
+    SetQuantityRequest,
+)
 from app.services import cart as cart_service
 from app.services import checkout as checkout_service
+from app.services import notifications
 from app.services import orders as order_service
+from app.services.email import send_safely
 
 router = APIRouter(tags=["Cart & Orders"])
 GuestToken = Annotated[str | None, Header(alias=SESSION_TOKEN_HEADER, max_length=64)]
@@ -85,6 +95,23 @@ async def clear_cart(db: DbSession, user: OptionalUser, guest_token: GuestToken 
     return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
+@router.get("/checkout/options", response_model=CheckoutOptions)
+async def checkout_options(user: OptionalUser) -> CheckoutOptions:
+    """What this viewer may choose at checkout, so the storefront never offers a
+    method the API would refuse (card until a gateway exists, invoice for B2B only)."""
+    methods = ["cash_on_delivery"]
+    if settings.CARD_PAYMENTS_ENABLED:
+        methods.append("card")
+    if user is not None and user.is_b2b:
+        methods.append("b2b_invoice")
+    return CheckoutOptions(
+        payment_methods=methods,
+        delivery_methods=["express", "pickup"],
+        express_shipping_cost=cart_service.EXPRESS_SHIPPING_COST,
+        free_shipping_threshold=cart_service.FREE_SHIPPING_THRESHOLD,
+    )
+
+
 @router.post(
     "/checkout",
     response_model=OrderDetail,
@@ -92,17 +119,26 @@ async def clear_cart(db: DbSession, user: OptionalUser, guest_token: GuestToken 
     dependencies=[Depends(checkout_limit)],
 )
 async def checkout(
-    payload: CheckoutRequest, db: DbSession, user: OptionalUser, guest_token: GuestToken = None
+    payload: CheckoutRequest,
+    db: DbSession,
+    user: OptionalUser,
+    background: BackgroundTasks,
+    guest_token: GuestToken = None,
 ) -> OrderDetail:
     try:
         order = await checkout_service.place_order(db, payload, user=user, guest_token=guest_token)
+    except checkout_service.CardPaymentsUnavailable:
+        raise HTTPException(
+            status.HTTP_422_UNPROCESSABLE_CONTENT,
+            "Card payment is not available yet. Please choose cash on delivery.",
+        ) from None
     except checkout_service.InvoiceNotAllowed:
         raise HTTPException(
             status.HTTP_403_FORBIDDEN, "Invoice payment is available only for approved company accounts."
         ) from None
     except checkout_service.GuestEmailRequired:
         raise HTTPException(
-            status.HTTP_422_UNPROCESSABLE_ENTITY, "customer.email is required for guests."
+            status.HTTP_422_UNPROCESSABLE_CONTENT, "customer.email is required for guests."
         ) from None
     except checkout_service.EmptyCart:
         await db.rollback()
@@ -125,7 +161,10 @@ async def checkout(
                 "available_credit": str(exc.available_credit),
             },
         ) from None
-    return OrderDetail.model_validate(order)
+    detail = OrderDetail.model_validate(order)
+    lines = [(i.name_snapshot, i.quantity, i.line_total) for i in detail.items]
+    background.add_task(send_safely, notifications.order_placed(order, lines))
+    return detail
 
 
 @router.get("/orders", response_model=OrderPage)
@@ -144,3 +183,28 @@ async def get_order(order_number: str, db: DbSession, user: CurrentUser) -> Orde
     if order is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Order not found.")
     return order
+
+
+@router.post("/orders/{order_number}/cancel", response_model=OrderDetail)
+async def cancel_order(
+    order_number: str,
+    db: DbSession,
+    user: CurrentUser,
+    background: BackgroundTasks,
+    payload: CancelRequest | None = None,
+) -> OrderDetail:
+    """The customer cancels their own order while it is still pending and unpaid.
+    Items go back to stock; an invoiced amount stops counting against credit."""
+    try:
+        order = await order_service.cancel_own_order(
+            db, order_number, user_id=user.id, reason=payload.reason if payload else None
+        )
+    except order_service.OrderNotFound:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Order not found.") from None
+    except order_service.InvalidTransition:
+        await db.rollback()
+        raise HTTPException(
+            status.HTTP_409_CONFLICT, "This order can no longer be cancelled online. Please contact us."
+        ) from None
+    background.add_task(send_safely, notifications.order_status_changed(order))
+    return await order_service.order_detail(db, order.id)

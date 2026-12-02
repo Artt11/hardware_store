@@ -39,6 +39,7 @@ from app.core.security import (
 from app.models.session import UserSession
 from app.models.user import User
 from app.schemas.auth import RegisterRequest
+from app.services import tokens
 
 
 class EmailTaken(Exception):
@@ -238,3 +239,79 @@ async def end_session(db: AsyncSession, token: str | None, *, kind: TokenKind) -
     )
     await db.commit()
     return bool(result.rowcount)  # type: ignore[attr-defined]
+
+
+# --- Password reset, password change, email verification ---------------------------
+
+
+async def _revoke_all_sessions(db: AsyncSession, user: User) -> None:
+    """Every access and refresh token of this user stops working immediately."""
+    user.token_version += 1
+    await db.execute(delete(UserSession).where(UserSession.user_id == user.id))
+
+
+async def request_password_reset(db: AsyncSession, email: str) -> str | None:
+    """Token for an active account, else None. The endpoint answers 202 either way,
+    and the email is sent after the response, so neither reveals whether it exists."""
+    user = await db.scalar(select(User).where(User.email == email, User.is_active))
+    if user is None:
+        return None
+    try:
+        token = await tokens.issue(
+            db, user, "password_reset", timedelta(minutes=settings.PASSWORD_RESET_TOKEN_MINUTES)
+        )
+    except tokens.TooSoon:
+        return None  # same 202 to the client; the earlier email is still valid
+    await db.commit()
+    return token
+
+
+async def reset_password(db: AsyncSession, raw_token: str, new_password: str) -> User:
+    """Set a new password from an emailed link. Signs out every device, clears any
+    login lockout, and counts as email verification (the link reached the inbox)."""
+    user = await tokens.consume(db, raw_token, "password_reset")
+    user.password_hash = await ahash_password(new_password)
+    user.failed_login_attempts = 0
+    user.locked_until = None
+    if user.email_verified_at is None:
+        user.email_verified_at = func.now()
+    await _revoke_all_sessions(db, user)
+    await db.commit()
+    await db.refresh(user)
+    return user
+
+
+async def change_password(db: AsyncSession, user: User, current: str, new: str) -> User:
+    """Requires the current password; signs out every other device (caller opens a new
+    session for this one)."""
+    locked = await db.scalar(select(User).where(User.id == user.id).with_for_update())
+    if locked is None or not await averify_password_or_dummy(current, locked.password_hash):
+        await db.rollback()
+        raise InvalidCredentials
+    locked.password_hash = await ahash_password(new)
+    await _revoke_all_sessions(db, locked)
+    await db.commit()
+    await db.refresh(locked)
+    return locked
+
+
+async def issue_email_verification(db: AsyncSession, user: User) -> str | None:
+    if user.email_verified_at is not None:
+        return None
+    try:
+        token = await tokens.issue(
+            db, user, "email_verify", timedelta(hours=settings.EMAIL_VERIFY_TOKEN_HOURS)
+        )
+    except tokens.TooSoon:
+        return None
+    await db.commit()
+    return token
+
+
+async def verify_email(db: AsyncSession, raw_token: str) -> User:
+    user = await tokens.consume(db, raw_token, "email_verify")
+    if user.email_verified_at is None:
+        user.email_verified_at = func.now()
+    await db.commit()
+    await db.refresh(user)
+    return user

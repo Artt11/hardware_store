@@ -3,6 +3,7 @@
 from app.models.base import Base
 from app.models.cart import Cart, CartItem
 from app.models.inventory import Inventory
+from app.models.ops import OrderEvent, RateLimit, UserToken
 from app.models.order import Order, OrderItem
 from app.models.product import Category, Product
 from app.models.session import UserSession
@@ -16,9 +17,12 @@ __all__ = [
     "Category",
     "Inventory",
     "Order",
+    "OrderEvent",
     "OrderItem",
     "Product",
+    "RateLimit",
     "User",
     "UserSession",
+    "UserToken",
     "WishlistItem",
 ]

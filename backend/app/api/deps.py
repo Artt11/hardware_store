@@ -45,6 +45,13 @@ async def get_optional_user(request: Request, db: DbSession) -> User | None:
     return await get_current_user(request, db)
 
 
+async def get_admin_user(user: Annotated[User, Depends(get_current_user)]) -> User:
+    """Staff only. A customer gets 403 (they are signed in, just not allowed)."""
+    if user.role != "admin":
+        raise HTTPException(status.HTTP_403_FORBIDDEN, "Staff access required.")
+    return user
+
+
 async def get_current_user_id(user: Annotated[User, Depends(get_current_user)]) -> UUID:
     return user.id
 
@@ -52,3 +59,4 @@ async def get_current_user_id(user: Annotated[User, Depends(get_current_user)]) 
 CurrentUser = Annotated[User, Depends(get_current_user)]
 OptionalUser = Annotated[User | None, Depends(get_optional_user)]
 CurrentUserId = Annotated[UUID, Depends(get_current_user_id)]
+AdminUser = Annotated[User, Depends(get_admin_user)]

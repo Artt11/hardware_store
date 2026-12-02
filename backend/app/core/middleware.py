@@ -13,8 +13,13 @@ SecurityMiddleware
   `Sec-Fetch-Site: cross-site` is refused outright. Server-to-server callers
   (future payment webhooks) need an explicit exemption here.
 
-Rate limiting is per process: with N workers the effective limit is N x max. The
-per-account lockout stored in PostgreSQL is the cross-worker brute-force defense.
+Rate limiting (RATE_LIMIT_BACKEND):
+- postgres (default, required in production): one fixed-window counter row per
+  key in `rate_limits`, incremented with a single atomic UPSERT, so every worker
+  and every container shares the same budget. A fixed window can admit up to 2x
+  max across a window boundary; the per-account lockout in `users` remains the
+  hard brute-force defense.
+- memory: per-process sliding window, for development and the test suite.
 """
 
 import ipaddress
@@ -22,13 +27,16 @@ import json
 import time
 from collections import deque
 from collections.abc import Callable, Coroutine
-from typing import Any
+from typing import Annotated, Any
 
 from cachetools import TTLCache
-from fastapi import HTTPException, Request, status
+from fastapi import Depends, HTTPException, Request, status
+from sqlalchemy import text
+from sqlalchemy.ext.asyncio import AsyncSession
 from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 from app.core.config import settings
+from app.core.database import get_db_session
 
 CSRF_HEADER = "X-Requested-With"
 SESSION_TOKEN_HEADER = "X-Session-Token"  # noqa: S105 - a header name, not a secret
@@ -162,18 +170,48 @@ def client_ip(request: Request) -> str:
     return str(parsed)
 
 
+_UPSERT_HIT = text(
+    """
+    INSERT INTO rate_limits AS r (key, window_start, hits)
+    VALUES (:key, to_timestamp(:window_start), 1)
+    ON CONFLICT (key) DO UPDATE SET
+        hits = CASE WHEN r.window_start = EXCLUDED.window_start THEN r.hits + 1 ELSE 1 END,
+        window_start = EXCLUDED.window_start
+    RETURNING hits
+    """
+)
+
+
+async def postgres_hit(db: AsyncSession, key: str, *, max_requests: int, window_seconds: int) -> int | None:
+    """Count a hit in the shared table. Returns seconds to wait if over the limit.
+    Committed immediately: it runs as a dependency, before the endpoint touches the session."""
+    now = time.time()
+    window_start = int(now // window_seconds) * window_seconds
+    hits = (await db.execute(_UPSERT_HIT, {"key": key[:200], "window_start": window_start})).scalar_one()
+    await db.commit()
+    if hits > max_requests:
+        return max(1, int(window_start + window_seconds - now) + 1)
+    return None
+
+
 def rate_limit(
     name: str, *, max_requests: int, window_seconds: int
-) -> Callable[[Request], Coroutine[Any, Any, None]]:
+) -> Callable[..., Coroutine[Any, Any, None]]:
     """FastAPI dependency factory: limit `name` per client IP.
 
-    Declared `async` so it runs on the event loop: the limiter's TTLCache is not
-    thread-safe, and sync dependencies run concurrently in a threadpool."""
+    Declared `async` so it runs on the event loop: the memory limiter's TTLCache is
+    not thread-safe, and sync dependencies run concurrently in a threadpool. The DB
+    session is the request's own (FastAPI caches it per request); with the memory
+    backend it is never used, so no connection is opened."""
 
-    async def dependency(request: Request) -> None:
-        retry_after = limiter.hit(
-            f"{name}:{client_ip(request)}", max_requests=max_requests, window_seconds=window_seconds
-        )
+    async def dependency(request: Request, db: Annotated[AsyncSession, Depends(get_db_session)]) -> None:
+        key = f"{name}:{client_ip(request)}"
+        if settings.RATE_LIMIT_BACKEND == "postgres":
+            retry_after = await postgres_hit(
+                db, key, max_requests=max_requests, window_seconds=window_seconds
+            )
+        else:
+            retry_after = limiter.hit(key, max_requests=max_requests, window_seconds=window_seconds)
         if retry_after is not None:
             raise HTTPException(
                 status.HTTP_429_TOO_MANY_REQUESTS,

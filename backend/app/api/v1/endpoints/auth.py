@@ -12,7 +12,7 @@ registration.
 
 from typing import Annotated, Any
 
-from fastapi import APIRouter, Depends, Header, HTTPException, Request, Response, status
+from fastapi import APIRouter, BackgroundTasks, Depends, Header, HTTPException, Request, Response, status
 from fastapi.responses import JSONResponse
 
 from app.api.deps import CurrentUser, DbSession, single_cookie
@@ -21,10 +21,21 @@ from app.core.middleware import rate_limit
 from app.core.security import TokenKind, default_lifetime
 from app.models.session import UserSession
 from app.models.user import User
-from app.schemas.auth import LoginRequest, RegisterRequest, UserProfile
+from app.schemas.auth import (
+    ChangePasswordRequest,
+    ForgotPasswordRequest,
+    LoginRequest,
+    RegisterRequest,
+    ResetPasswordRequest,
+    UserProfile,
+    VerifyEmailRequest,
+)
 from app.services import auth as service
 from app.services import cart as cart_service
+from app.services import notifications
 from app.services.auth import InvalidSession
+from app.services.email import send_safely
+from app.services.tokens import InvalidToken
 
 router = APIRouter(prefix="/auth", tags=["Authentication"])
 GuestToken = Annotated[str | None, Header(alias="X-Session-Token", max_length=64)]
@@ -33,6 +44,9 @@ _window = settings.RATE_LIMIT_WINDOW_SECONDS
 login_limit = rate_limit("login", max_requests=settings.RATE_LIMIT_LOGIN_MAX, window_seconds=_window)
 register_limit = rate_limit("register", max_requests=settings.RATE_LIMIT_REGISTER_MAX, window_seconds=_window)
 refresh_limit = rate_limit("refresh", max_requests=30, window_seconds=_window)
+password_limit = rate_limit("password", max_requests=settings.RATE_LIMIT_LOGIN_MAX, window_seconds=_window)
+email_limit = rate_limit("verify-email", max_requests=settings.RATE_LIMIT_LOGIN_MAX, window_seconds=_window)
+INVALID_LINK = HTTPException(status.HTTP_400_BAD_REQUEST, "This link is invalid or has expired.")
 
 
 def _cookie_options() -> dict[str, Any]:
@@ -79,7 +93,11 @@ async def _merge_guest_cart(db: DbSession, user: User, guest_token: str | None) 
     dependencies=[Depends(register_limit)],
 )
 async def register(
-    payload: RegisterRequest, response: Response, db: DbSession, guest_token: GuestToken = None
+    payload: RegisterRequest,
+    response: Response,
+    db: DbSession,
+    background: BackgroundTasks,
+    guest_token: GuestToken = None,
 ) -> UserProfile:
     try:
         user = await service.register(db, payload)
@@ -87,6 +105,9 @@ async def register(
         raise HTTPException(status.HTTP_409_CONFLICT, "An account with this email already exists.") from None
     await _merge_guest_cart(db, user, guest_token)
     _set_session_cookies(response, user, await service.start_session(db, user))
+    token = await service.issue_email_verification(db, user)
+    if token:
+        background.add_task(send_safely, notifications.verify_email(user.email, token))
     return UserProfile.model_validate(user)
 
 
@@ -139,3 +160,66 @@ async def logout(request: Request, db: DbSession) -> Response:
 @router.get("/me", response_model=UserProfile)
 async def me(user: CurrentUser) -> UserProfile:
     return UserProfile.model_validate(user)
+
+
+@router.post("/password/forgot", status_code=status.HTTP_202_ACCEPTED, dependencies=[Depends(password_limit)])
+async def forgot_password(
+    payload: ForgotPasswordRequest, db: DbSession, background: BackgroundTasks
+) -> Response:
+    """Always 202 with an empty body: the answer never tells whether the email exists."""
+    email = str(payload.email)
+    token = await service.request_password_reset(db, email)
+    if token:
+        background.add_task(send_safely, notifications.password_reset(email, token))
+    return Response(status_code=status.HTTP_202_ACCEPTED)
+
+
+@router.post(
+    "/password/reset", status_code=status.HTTP_204_NO_CONTENT, dependencies=[Depends(password_limit)]
+)
+async def reset_password(
+    payload: ResetPasswordRequest, db: DbSession, background: BackgroundTasks
+) -> Response:
+    """Sets the new password and signs out every device; the customer then signs in."""
+    try:
+        user = await service.reset_password(db, payload.token, payload.password)
+    except InvalidToken:
+        raise INVALID_LINK from None
+    background.add_task(send_safely, notifications.password_changed(user.email))
+    response = Response(status_code=status.HTTP_204_NO_CONTENT)
+    _clear_session_cookies(response)
+    return response
+
+
+@router.post("/password/change", response_model=UserProfile, dependencies=[Depends(password_limit)])
+async def change_password(
+    payload: ChangePasswordRequest, user: CurrentUser, db: DbSession, background: BackgroundTasks
+) -> Response:
+    """Other devices are signed out; this one gets a fresh session."""
+    try:
+        updated = await service.change_password(db, user, payload.current_password, payload.new_password)
+    except service.InvalidCredentials:
+        raise HTTPException(status.HTTP_400_BAD_REQUEST, "Current password is incorrect.") from None
+    response = JSONResponse(UserProfile.model_validate(updated).model_dump(mode="json"))
+    _set_session_cookies(response, updated, await service.start_session(db, updated))
+    background.add_task(send_safely, notifications.password_changed(updated.email))
+    return response
+
+
+@router.post("/email/verify", response_model=UserProfile, dependencies=[Depends(email_limit)])
+async def verify_email(payload: VerifyEmailRequest, db: DbSession) -> UserProfile:
+    try:
+        user = await service.verify_email(db, payload.token)
+    except InvalidToken:
+        raise INVALID_LINK from None
+    return UserProfile.model_validate(user)
+
+
+@router.post(
+    "/email/verify/resend", status_code=status.HTTP_202_ACCEPTED, dependencies=[Depends(email_limit)]
+)
+async def resend_verification(user: CurrentUser, db: DbSession, background: BackgroundTasks) -> Response:
+    token = await service.issue_email_verification(db, user)
+    if token:
+        background.add_task(send_safely, notifications.verify_email(user.email, token))
+    return Response(status_code=status.HTTP_202_ACCEPTED)

@@ -20,6 +20,10 @@ engine: AsyncEngine = create_async_engine(
     max_overflow=settings.DB_MAX_OVERFLOW,
     pool_pre_ping=True,
     pool_recycle=1800,
+    # Per connection, so it holds on any PostgreSQL (managed services included), not only
+    # where someone ran ALTER DATABASE: with the default 4.0 the planner seq-scans products
+    # instead of using the trigram indexes (search 27 ms -> 3.8 ms, see PERF.md).
+    connect_args={"server_settings": {"random_page_cost": str(settings.DB_RANDOM_PAGE_COST)}},
 )
 SessionFactory = async_sessionmaker(engine, expire_on_commit=False, autoflush=False)
 

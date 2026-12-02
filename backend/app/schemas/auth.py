@@ -21,6 +21,20 @@ def _clean(value: str | None) -> str | None:
     return stripped or None
 
 
+def validate_new_password(value: str) -> str:
+    """Policy for every password a user chooses (sign-up, reset, change)."""
+    if len(value.encode()) > MAX_PASSWORD_BYTES:
+        raise ValueError(f"Password must be at most {MAX_PASSWORD_BYTES} bytes")
+    if not (any(c.isalpha() for c in value) and any(c.isdigit() for c in value)):
+        raise ValueError("Password must contain letters and digits")
+    return value
+
+
+NewPassword = Field(min_length=MIN_PASSWORD_LENGTH, max_length=MAX_PASSWORD_BYTES)
+# A token in a URL: urlsafe base64 of 32 random bytes is 43 chars.
+OneTimeToken = Field(min_length=20, max_length=128, pattern=r"^[A-Za-z0-9_-]+$")
+
+
 class RegisterRequest(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
 
@@ -37,11 +51,7 @@ class RegisterRequest(BaseModel):
     @field_validator("password")
     @classmethod
     def _password_fits_bcrypt(cls, value: str) -> str:
-        if len(value.encode()) > MAX_PASSWORD_BYTES:
-            raise ValueError(f"Password must be at most {MAX_PASSWORD_BYTES} bytes")
-        if not (any(c.isalpha() for c in value) and any(c.isdigit() for c in value)):
-            raise ValueError("Password must contain letters and digits")
-        return value
+        return validate_new_password(value)
 
     @field_validator("first_name", "last_name", "company_name", "contact_person")
     @classmethod
@@ -106,3 +116,49 @@ class UserProfile(BaseModel):
     is_verified: bool
     is_b2b: bool = Field(description="Approved company account: wholesale prices and invoicing")
     created_at: datetime
+    email_verified: bool = Field(description="The customer opened the verification link")
+
+    @model_validator(mode="before")
+    @classmethod
+    def _email_verified(cls, data: object) -> object:
+        if isinstance(data, dict):
+            return data
+        return {
+            **{name: getattr(data, name) for name in cls.model_fields if hasattr(data, name)},
+            "email_verified": getattr(data, "email_verified_at", None) is not None,
+        }
+
+
+class ForgotPasswordRequest(BaseModel):
+    email: EmailStr
+
+
+class ResetPasswordRequest(BaseModel):
+    token: str = OneTimeToken
+    password: str = NewPassword
+
+    @field_validator("password")
+    @classmethod
+    def _policy(cls, value: str) -> str:
+        return validate_new_password(value)
+
+
+class ChangePasswordRequest(BaseModel):
+    current_password: str = Field(min_length=1, max_length=MAX_PASSWORD_BYTES)
+    new_password: str = NewPassword
+
+    @field_validator("new_password")
+    @classmethod
+    def _policy(cls, value: str) -> str:
+        return validate_new_password(value)
+
+    @field_validator("current_password")
+    @classmethod
+    def _fits_bcrypt(cls, value: str) -> str:
+        if len(value.encode("utf-8", errors="replace")) > MAX_PASSWORD_BYTES:
+            raise ValueError(f"Password must be at most {MAX_PASSWORD_BYTES} bytes")
+        return value
+
+
+class VerifyEmailRequest(BaseModel):
+    token: str = OneTimeToken

@@ -69,6 +69,18 @@ class ShippingAddress(BaseModel):
     postal_code: str | None = Field(default=None, max_length=10)
 
 
+class CancelRequest(BaseModel):
+    reason: str | None = Field(default=None, max_length=500)
+
+
+class CheckoutOptions(BaseModel):
+    payment_methods: list[Literal["card", "cash_on_delivery", "b2b_invoice"]]
+    delivery_methods: list[Literal["express", "pickup"]]
+    express_shipping_cost: Decimal
+    free_shipping_threshold: Decimal
+    currency: str = "AMD"
+
+
 class CheckoutRequest(BaseModel):
     delivery_method: Literal["express", "pickup"]
     payment_method: Literal["card", "cash_on_delivery", "b2b_invoice"]

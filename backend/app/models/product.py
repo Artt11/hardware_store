@@ -65,7 +65,12 @@ class Product(UUIDPrimaryKey, Timestamps, Base):
     )
 
     category_id: Mapped[uuid.UUID] = mapped_column(
-        UUID(as_uuid=True), ForeignKey("categories.id", ondelete="RESTRICT"), nullable=False
+        # Own index: the composite one above leads with is_active, so it cannot serve the
+        # FK RESTRICT check when a category is deleted, nor plain category lookups.
+        UUID(as_uuid=True),
+        ForeignKey("categories.id", ondelete="RESTRICT"),
+        nullable=False,
+        index=True,
     )
     sku: Mapped[str] = mapped_column(String(64), unique=True, nullable=False)
     slug: Mapped[str] = mapped_column(String(80), unique=True, nullable=False)

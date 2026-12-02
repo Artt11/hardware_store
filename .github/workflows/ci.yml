@@ -52,6 +52,8 @@ jobs:
         run: ruff format --check app tests alembic
       - name: Type check (strict)
         run: mypy app
+      - name: Security lint (bandit, medium+)
+        run: bandit -q -r app -ll
       - name: Tests (unit + integration + concurrency, real PostgreSQL)
         run: pytest -q
       - name: Dependency audit

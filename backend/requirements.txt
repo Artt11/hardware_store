@@ -12,3 +12,4 @@ PyJWT==2.15.1
 cachetools==8.0.1
 openpyxl==3.1.5
 defusedxml==0.7.1
+sentry-sdk==2.77.0

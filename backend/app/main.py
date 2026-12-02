@@ -1,3 +1,4 @@
+import logging
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 
@@ -6,10 +7,20 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
-from app.api.v1.endpoints import auth, commerce, products, search, wishlist
+from app.api.v1.endpoints import admin, auth, commerce, products, search, wishlist
 from app.core.config import settings
 from app.core.database import dispose_engine, ping_database, verify_database_connection
 from app.core.middleware import CSRF_HEADER, SESSION_TOKEN_HEADER, SecurityMiddleware
+from app.core.observability import (
+    REQUEST_ID_HEADER,
+    RequestContextMiddleware,
+    configure_logging,
+    init_sentry,
+)
+
+configure_logging()
+init_sentry()
+logger = logging.getLogger(__name__)
 
 
 @asynccontextmanager
@@ -39,9 +50,10 @@ app.add_middleware(
     allow_credentials=True,  # HttpOnly auth cookies
     allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"],
     allow_headers=["Content-Type", "Accept", CSRF_HEADER, SESSION_TOKEN_HEADER],
-    expose_headers=["Retry-After", SESSION_TOKEN_HEADER],
+    expose_headers=["Retry-After", SESSION_TOKEN_HEADER, REQUEST_ID_HEADER],
 )
 app.add_middleware(SecurityMiddleware)
+app.add_middleware(RequestContextMiddleware)  # outermost: every response gets an id and an access line
 
 
 @app.exception_handler(RequestValidationError)
@@ -53,9 +65,14 @@ async def validation_error_handler(_request: Request, exc: RequestValidationErro
 
 
 @app.exception_handler(Exception)
-async def unhandled_error_handler(_request: Request, _exc: Exception) -> JSONResponse:
-    # Details go to the server log (uvicorn logs the traceback); clients get nothing internal.
-    return JSONResponse({"detail": "Internal server error."}, status_code=500)
+async def unhandled_error_handler(request: Request, exc: Exception) -> JSONResponse:
+    """Traceback to our log (with the request id) and Sentry; the client gets only the
+    request id, which support can use to find the log line."""
+    logger.error("unhandled error on %s %s", request.method, request.url.path, exc_info=exc)
+    return JSONResponse(
+        {"detail": "Internal server error.", "request_id": getattr(request.state, "request_id", None)},
+        status_code=500,
+    )
 
 
 app.include_router(auth.router, prefix=settings.API_V1_PREFIX)
@@ -63,6 +80,7 @@ app.include_router(products.router, prefix=settings.API_V1_PREFIX)
 app.include_router(search.router, prefix=settings.API_V1_PREFIX)
 app.include_router(wishlist.router, prefix=settings.API_V1_PREFIX)
 app.include_router(commerce.router, prefix=settings.API_V1_PREFIX)
+app.include_router(admin.router, prefix=settings.API_V1_PREFIX)
 
 
 @app.get("/health", tags=["Health"])

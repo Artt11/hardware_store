@@ -52,7 +52,7 @@ class CatalogQuery:
     lang: Lang = "hy"
 
 
-def _escape_like(term: str) -> str:
+def escape_like(term: str) -> str:
     return term.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
 
 
@@ -76,7 +76,7 @@ def display_name(lang: Lang) -> ColumnElement[str]:
 
 
 def search_condition(q: str) -> ColumnElement[bool]:
-    pattern = f"%{_escape_like(q)}%"
+    pattern = f"%{escape_like(q)}%"
     return or_(
         Product.name.ilike(pattern, escape="\\"),
         Product.name_ru.ilike(pattern, escape="\\"),
@@ -127,7 +127,7 @@ def _order_by(query: CatalogQuery) -> list[Any]:
         return [
             case(
                 (or_(Product.sku == q, Product.barcode == q), 0),
-                (name.ilike(f"{_escape_like(q)}%", escape="\\"), 1),
+                (name.ilike(f"{escape_like(q)}%", escape="\\"), 1),
                 else_=2,
             ),
             # Rank by the name the customer reads; an Armenian query typed on the

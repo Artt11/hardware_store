@@ -20,13 +20,37 @@ def prod(**overrides: Any) -> Settings:
         "JWT_SECRET": STRONG_A,
         "JWT_REFRESH_SECRET": STRONG_B,
         "CORS_ORIGINS": ["https://suro.am"],
+        "STORE_PUBLIC_URL": "https://suro.am",
+        "RATE_LIMIT_BACKEND": "postgres",
     }
     values.update(overrides)
     return Settings(_env_file=None, **values)
 
 
 def test_valid_production_settings_load() -> None:
-    assert prod().is_production
+    settings = prod()
+    assert settings.is_production
+    assert settings.log_format == "json"
+
+
+def test_production_requires_shared_rate_limits() -> None:
+    with pytest.raises(ValidationError, match="RATE_LIMIT_BACKEND"):
+        prod(RATE_LIMIT_BACKEND="memory")
+
+
+def test_production_requires_https_store_url_for_email_links() -> None:
+    with pytest.raises(ValidationError, match="STORE_PUBLIC_URL"):
+        prod(STORE_PUBLIC_URL="http://localhost:5173")
+
+
+def test_production_smtp_backend_needs_a_host() -> None:
+    with pytest.raises(ValidationError, match="SMTP_HOST"):
+        prod(EMAIL_BACKEND="smtp")
+    assert prod(EMAIL_BACKEND="smtp", SMTP_HOST="smtp.example.am").SMTP_HOST == "smtp.example.am"
+
+
+def test_card_payments_are_off_by_default() -> None:
+    assert prod().CARD_PAYMENTS_ENABLED is False
 
 
 @pytest.mark.parametrize("secret", ["", "changeme", "short-secret", "x" * 40])

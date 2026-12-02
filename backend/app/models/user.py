@@ -64,7 +64,10 @@ class User(UUIDPrimaryKey, Timestamps, Base):
     locked_until: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     last_login_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     is_active: Mapped[bool] = mapped_column(Boolean, server_default=text("true"), nullable=False)
+    # Staff approval of a company account (B2B). Not the same as email_verified_at.
     is_verified: Mapped[bool] = mapped_column(Boolean, server_default=text("false"), nullable=False)
+    # Set when the customer opens the verification link sent to their email.
+    email_verified_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 
     # Orders are financial records: deleting a user keeps them (FK SET NULL; orders
     # carry their own customer snapshot).
