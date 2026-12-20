@@ -1,0 +1,3500 @@
+[
+  {
+    "id": 1,
+    "name": "3D Խաչուկ 0․8մմ <100 հ>",
+    "price": 1000,
+    "image": "/catalog-images/image73.jpg"
+  },
+  {
+    "id": 2,
+    "name": "3D Խաչուկ 1,0մմ <100 հ>",
+    "price": 1000,
+    "image": "/catalog-images/image77.jpg"
+  },
+  {
+    "id": 3,
+    "name": "3D Խաչուկ 1,5մմ <100 հ>",
+    "price": 1000,
+    "image": "/catalog-images/image5.jpg"
+  },
+  {
+    "id": 4,
+    "name": "3D Խաչուկ 2,0մմ <100 հ>",
+    "price": 1000,
+    "image": "/catalog-images/image15.jpg"
+  },
+  {
+    "id": 5,
+    "name": "3D Սեպ <50 հ>",
+    "price": 1200,
+    "image": "/catalog-images/image1.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Մասկա պաշտպանիչ",
+    "price": 2000,
+    "image": "/catalog-images/image6.png"
+  },
+  {
+    "id": 7,
+    "name": "Դույլ 16 լ պլաստմասս",
+    "price": 1400,
+    "image": "/catalog-images/image75.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Դույլ 20լ պլաստմասս",
+    "price": 1500,
+    "image": "/catalog-images/image7.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Դույլ ցինկապատ 9 լ",
+    "price": 1950,
+    "image": "/catalog-images/image4.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Դույլ ցինկապատ, 12 լ",
+    "price": 2100,
+    "image": "/catalog-images/image4.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Դույլ ցինկապատ, 15 լ",
+    "price": 2300,
+    "image": "/catalog-images/image4.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Թաս շինարարական, կլոր 40լ",
+    "price": 2700,
+    "image": "/catalog-images/image78.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Թաս շինարարական, կլոր 60լ",
+    "price": 2900,
+    "image": "/catalog-images/image78.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Թաս շինարարական,կլոր 90լ",
+    "price": 3300,
+    "image": "/catalog-images/image78.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Ատրճանակ սիլիկոնե",
+    "price": 1300,
+    "image": "/catalog-images/image23.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Ատրճանակ սիլիկոնե պինդ",
+    "price": 2000,
+    "image": "/catalog-images/image60.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Ատրճանակ սիլիկոնի պլաստիկ",
+    "price": 1200,
+    "image": "/catalog-images/image36.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Ատրճանակ փրփուրի",
+    "price": 3400,
+    "image": "/catalog-images/image14.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Ատրճանակ փրփուրի < ՄԱՍՏԵՐ>",
+    "price": 4000,
+    "image": "/catalog-images/image11.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Թել շինարարական (պոլիմերային) ԼIT 1,0*100մ",
+    "price": 350,
+    "image": "/catalog-images/image47.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Թել գունավոր",
+    "price": 200,
+    "image": "/catalog-images/image70.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Սկոչ արմիրովաննի 20մ",
+    "price": 1000,
+    "image": "/catalog-images/image3.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Սկոչ թափանցիկ 120մ",
+    "price": 600,
+    "image": "/catalog-images/image21.png"
+  },
+  {
+    "id": 24,
+    "name": "Ժապավեն Թղթե 30 մ",
+    "price": 650,
+    "image": "/catalog-images/image8.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Ժապավեն Թղթե 50 մ",
+    "price": 850,
+    "image": "/catalog-images/image35.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Ժապավեն զգուշացնող 50մմ*100մ",
+    "price": 1200,
+    "image": "/catalog-images/image91.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Ժապավեն մեկուսիչ 17 մմ*10մ գունավոր GLOBAL",
+    "price": 200,
+    "image": "/catalog-images/image13.png"
+  },
+  {
+    "id": 28,
+    "name": "Սկոչ երկկողմանի 6մմ*5մ",
+    "price": 500,
+    "image": "/catalog-images/image41.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Սկոչ երկկողմանի 8մմ*5մ",
+    "price": 650,
+    "image": "/catalog-images/image10.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Սկոչ երկկողմանի․ 10մմ*5մ",
+    "price": 800,
+    "image": "/catalog-images/image33.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Սկոչ երկկողմանի․ 12մմ*5մ",
+    "price": 900,
+    "image": "/catalog-images/image33.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Սկոչ երկկողմանի․ 15մմ*5մ",
+    "price": 1100,
+    "image": "/catalog-images/image33.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Ալմաստե Սկավառակ 125մմ 2 շարկ <M-STORM>",
+    "price": 4400,
+    "image": "/catalog-images/image24.png"
+  },
+  {
+    "id": 34,
+    "name": "Ալմաստե Սկավառակ 125մմ բումերանգ",
+    "price": 4200,
+    "image": "/catalog-images/image24.png"
+  },
+  {
+    "id": 35,
+    "name": "Դիսկ ալմազե սեգմենտ 125մմ <Դիսկ․",
+    "price": 2200,
+    "image": "/catalog-images/image2.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Դիսկ ալմազե տուռբո 125մմ <դիսկ>",
+    "price": 1600,
+    "image": "/catalog-images/image2.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Դիսկ ալմազե սալիկի 125մմ <դիսկ>",
+    "price": 4000,
+    "image": "/catalog-images/image2.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Դիսկ երկաթ կտրող 125*1,2 <RAZ>",
+    "price": 350,
+    "image": "/catalog-images/image29.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Դիսկ թերթիկավոր<лепестковый торцевой> 125մմ․P120",
+    "price": 600,
+    "image": "/catalog-images/image18.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Շուշաթուղթ P100 1*100",
+    "price": 5400,
+    "image": "/catalog-images/image12.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Բռնիչ շուշաթղթի, կլոր 125 մմ",
+    "price": 2400,
+    "image": "/catalog-images/image34.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Բռնիչ շուշաթղթի, ուղանկյուն",
+    "price": 2400,
+    "image": "/catalog-images/image32.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Շուշաթղթի ափսե,125 մմ բարակ",
+    "price": 1000,
+    "image": "/catalog-images/image25.jpg"
+  },
+  {
+    "id": 46,
+    "name": "Խոզանակ մետաղի կոշտ 65մմ",
+    "price": 880,
+    "image": "/catalog-images/image27.jpg"
+  },
+  {
+    "id": 47,
+    "name": "Խոզանակ մետաղի կոշտ 75մմ",
+    "price": 900,
+    "image": "/catalog-images/image22.jpg"
+  },
+  {
+    "id": 48,
+    "name": "Խոզանակ մետաղի կոշտ․ 100մմ",
+    "price": 1400,
+    "image": "/catalog-images/image65.jpg"
+  },
+  {
+    "id": 49,
+    "name": "Խոզանակ մետաղի դեղին 65մմ",
+    "price": 700,
+    "image": "/catalog-images/image49.jpg"
+  },
+  {
+    "id": 50,
+    "name": "Խոզանակ մետաղի դեղին 75մմ",
+    "price": 800,
+    "image": "/catalog-images/image26.jpg"
+  },
+  {
+    "id": 51,
+    "name": "Խոզանակ մետաղի դեղին․ 100մմ",
+    "price": 1200,
+    "image": "/catalog-images/image20.jpg"
+  },
+  {
+    "id": 52,
+    "name": "Խոզանակ մետաղի դեղին․ 125մմ",
+    "price": 2000,
+    "image": "/catalog-images/image30.jpg"
+  },
+  {
+    "id": 53,
+    "name": "Խոզանակ մակլովիցա 150*50 մմ կարմիր",
+    "price": 1000,
+    "image": "/catalog-images/image9.jpg"
+  },
+  {
+    "id": 54,
+    "name": "Խոզանակ․25մմ կարմիր",
+    "price": 200,
+    "image": "/catalog-images/image16.jpg"
+  },
+  {
+    "id": 57,
+    "name": "Խոզանակ․75մմ կարմիր",
+    "price": 500,
+    "image": "/catalog-images/image68.jpg"
+  },
+  {
+    "id": 59,
+    "name": "Խոզանակ երկաթյա ձերքի",
+    "price": 600,
+    "image": "/catalog-images/image17.jpg"
+  },
+  {
+    "id": 60,
+    "name": "Նաժովկա գիպսակարտոնե 448",
+    "price": 2500,
+    "image": "/catalog-images/image19.jpg"
+  },
+  {
+    "id": 61,
+    "name": "Խոզանակ * 6 շարկ պլաստմասի ձերքի",
+    "price": 800,
+    "image": "/catalog-images/image28.jpg"
+  },
+  {
+    "id": 62,
+    "name": "Բանալիների հավաքածու <XIAN YU> ․8 հատ",
+    "price": 5500,
+    "image": "/catalog-images/image31.jpg"
+  },
+  {
+    "id": 63,
+    "name": "Ծեփիչ 100մմ <354 Շպակլի>",
+    "price": 400,
+    "image": "/catalog-images/image64.jpg"
+  },
+  {
+    "id": 64,
+    "name": "Ծեփիչ .100մմ ներժ <Շպակլի>",
+    "price": 600,
+    "image": "/catalog-images/image76.jpg"
+  },
+  {
+    "id": 65,
+    "name": "Երկարաձգիչ պտուտակահանի 300 մմ",
+    "price": 1000,
+    "image": "/catalog-images/image37.jpg"
+  },
+  {
+    "id": 66,
+    "name": "կարգավորելի բռնկում *8 <կլեշ> ֆիկսատրով",
+    "price": 3700,
+    "image": "/catalog-images/image39.jpg"
+  },
+  {
+    "id": 67,
+    "name": "կարգավորելի բռնկում․*10 <կլեշ> ֆիկսատրով",
+    "price": 4600,
+    "image": "/catalog-images/image43.jpg"
+  },
+  {
+    "id": 68,
+    "name": "կարգավորելի բռնկում․*12 <կլեշ> ֆիկսատրով",
+    "price": 5200,
+    "image": "/catalog-images/image109.jpg"
+  },
+  {
+    "id": 69,
+    "name": "կարգավորելի բռնկում *8 <կլեշ>",
+    "price": 3200,
+    "image": "/catalog-images/image44.jpg"
+  },
+  {
+    "id": 70,
+    "name": "կարգավորելի բռնկում *10 <կլեշ>",
+    "price": 3700,
+    "image": "/catalog-images/image53.jpg"
+  },
+  {
+    "id": 71,
+    "name": "Բանալի, 8մմ/8մմ,կոմբինացված",
+    "price": 650,
+    "image": "/catalog-images/image88.jpg"
+  },
+  {
+    "id": 72,
+    "name": "Բանալի․10մմ/10մմ,կոմբինացված",
+    "price": 700,
+    "image": "/catalog-images/image54.jpg"
+  },
+  {
+    "id": 73,
+    "name": "Բանալի․12մմ/12մմ,կոմբինացված",
+    "price": 900,
+    "image": "/catalog-images/image38.jpg"
+  },
+  {
+    "id": 74,
+    "name": "Բանալի․13մմ/13մմ,կոմբինացված",
+    "price": 1000,
+    "image": "/catalog-images/image85.jpg"
+  },
+  {
+    "id": 75,
+    "name": "Բանալի․17մմ/17մմ,կոմբինացված",
+    "price": 1500,
+    "image": "/catalog-images/image40.jpg"
+  },
+  {
+    "id": 76,
+    "name": "Բանալի․19մմ/19մմ,կոմբինացված",
+    "price": 1700,
+    "image": "/catalog-images/image46.jpg"
+  },
+  {
+    "id": 77,
+    "name": "Տրիշոտկա 1/2 <ALMOND>",
+    "price": 3500,
+    "image": "/catalog-images/image42.jpg"
+  },
+  {
+    "id": 78,
+    "name": "Տրիշոտկա 3/8 <ALMOND>",
+    "price": 3300,
+    "image": "/catalog-images/image71.jpg"
+  },
+  {
+    "id": 79,
+    "name": "Փական սեղմիչ <յազվա կլյուչ>",
+    "price": 2700,
+    "image": "/catalog-images/image45.jpg"
+  },
+  {
+    "id": 80,
+    "name": "Փական սեղմիչ պլաստիկ բռնակ <յազվա կլյուչ>",
+    "price": 3000,
+    "image": "/catalog-images/image51.jpg"
+  },
+  {
+    "id": 81,
+    "name": "Բանալի կարգավորելի #․8-200մմ Rekord",
+    "price": 2800,
+    "image": "/catalog-images/image62.jpg"
+  },
+  {
+    "id": 82,
+    "name": "Բանալի կարգավորելի #10- 250մմ Rekord",
+    "price": 3600,
+    "image": "/catalog-images/image66.jpg"
+  },
+  {
+    "id": 83,
+    "name": "Բանալի կարգավորելի 0-150մմ",
+    "price": 4500,
+    "image": "/catalog-images/image56.jpg"
+  },
+  {
+    "id": 84,
+    "name": "Բանալի կարգավորելի 0-200մմ Exprofil",
+    "price": 6500,
+    "image": "/catalog-images/image62.jpg"
+  },
+  {
+    "id": 85,
+    "name": "Բանալի խողովակի N 1․0",
+    "price": 4600,
+    "image": "/catalog-images/image79.jpg"
+  },
+  {
+    "id": 86,
+    "name": "Բանալի խողովակի N 1․5",
+    "price": 5500,
+    "image": "/catalog-images/image74.jpg"
+  },
+  {
+    "id": 87,
+    "name": "Կտրիչ տափակաբերան N 6 <կլեշի>",
+    "price": 2500,
+    "image": "/catalog-images/image55.jpg"
+  },
+  {
+    "id": 88,
+    "name": "Կտրիչ տափակաբերան N 8 <կլեշի>",
+    "price": 3000,
+    "image": "/catalog-images/image96.jpg"
+  },
+  {
+    "id": 89,
+    "name": "Հարթաշուրթ 160մմ <пассатижи>",
+    "price": 2300,
+    "image": "/catalog-images/image63.jpg"
+  },
+  {
+    "id": 90,
+    "name": "Հարթաշուրթ 180մմ <пассатижи>",
+    "price": 2600,
+    "image": "/catalog-images/image67.jpg"
+  },
+  {
+    "id": 91,
+    "name": "Մկրատ ժեշտի 300մմ ուղիղ",
+    "price": 4000,
+    "image": "/catalog-images/image48.jpg"
+  },
+  {
+    "id": 92,
+    "name": "Մկրատ ժեշտի 250 մմ ուղիղ",
+    "price": 3800,
+    "image": "/catalog-images/image69.jpg"
+  },
+  {
+    "id": 93,
+    "name": "Մկրատ ժեշտի 250մմ աջ",
+    "price": 3800,
+    "image": "/catalog-images/image52.jpg"
+  },
+  {
+    "id": 94,
+    "name": "Մկրատ ժեշտի 250մմ ձախ",
+    "price": 3800,
+    "image": "/catalog-images/image50.jpg"
+  },
+  {
+    "id": 95,
+    "name": "Նաժովկա փայտե 450մմ <կապույտ բռնակ>",
+    "price": 3200,
+    "image": "/catalog-images/image57.jpg"
+  },
+  {
+    "id": 96,
+    "name": "Նաժովկա փայտե 450մմ PROFESSIONAL",
+    "price": 2500,
+    "image": "/catalog-images/image59.jpg"
+  },
+  {
+    "id": 97,
+    "name": "Նաժովկա երկաթյա 450մմ <ZINE>",
+    "price": 1600,
+    "image": "/catalog-images/image72.jpg"
+  },
+  {
+    "id": 98,
+    "name": "Նաժովկա երկաթյա LIT",
+    "price": 2000,
+    "image": "/catalog-images/image82.jpg"
+  },
+  {
+    "id": 99,
+    "name": "Ուգոլնիկ 40*60 սև",
+    "price": 2000,
+    "image": "/catalog-images/image132.jpg"
+  },
+  {
+    "id": 100,
+    "name": "Քանոն շինարարական 50 սմ",
+    "price": 800,
+    "image": "/catalog-images/image61.jpg"
+  },
+  {
+    "id": 101,
+    "name": "Ուգոլնիկ 30սմ <դեղին>",
+    "price": 1000,
+    "image": "/catalog-images/image81.jpg"
+  },
+  {
+    "id": 102,
+    "name": "Ուգոլնիկ 35 սմ <դեղին>",
+    "price": 1200,
+    "image": "/catalog-images/image80.jpg"
+  },
+  {
+    "id": 103,
+    "name": "Ուգոլնիկ 40 սմ <դեղին>",
+    "price": 1400,
+    "image": "/catalog-images/image80.jpg"
+  },
+  {
+    "id": 104,
+    "name": "Մալա գյաջի",
+    "price": 1500,
+    "image": "/catalog-images/image116.jpg"
+  },
+  {
+    "id": 105,
+    "name": "Մալա սրտաձև <Ռակետա>160մմ",
+    "price": 1000,
+    "image": "/catalog-images/image174.jpg"
+  },
+  {
+    "id": 106,
+    "name": "Հարթաչափ Մաստեր 60սմ",
+    "price": 5500,
+    "image": "/catalog-images/image113.jpg"
+  },
+  {
+    "id": 107,
+    "name": "Հարթաչափ Մաստեր 80սմ",
+    "price": 8500,
+    "image": "/catalog-images/image113.jpg"
+  },
+  {
+    "id": 108,
+    "name": "Հարթաչափ Մաստեր․ 100սմ",
+    "price": 9500,
+    "image": "/catalog-images/image113.jpg"
+  },
+  {
+    "id": 110,
+    "name": "Դանակ գրասենյակաին 18մմ գունավոր",
+    "price": 600,
+    "image": "/catalog-images/image86.jpg"
+  },
+  {
+    "id": 111,
+    "name": "Դանակ գրասենյակային 18մմ 121",
+    "price": 400,
+    "image": "/catalog-images/image89.jpg"
+  },
+  {
+    "id": 112,
+    "name": "Դանակ գրասենյակաին 18մմ 21Մ Էժան",
+    "price": 200,
+    "image": "/catalog-images/image118.jpg"
+  },
+  {
+    "id": 113,
+    "name": "Դանակի միջուկ 18մմ սպիտակ",
+    "price": 300,
+    "image": "/catalog-images/image83.jpg"
+  },
+  {
+    "id": 114,
+    "name": "Դանակի միջուկ սև <Export>",
+    "price": 400,
+    "image": "/catalog-images/image122.jpg"
+  },
+  {
+    "id": 115,
+    "name": "Դանակի միջուկ 18մմ սև մաստեր",
+    "price": 500,
+    "image": "/catalog-images/image84.jpg"
+  },
+  {
+    "id": 116,
+    "name": "Դանակ գրասենյակաին 18մմ զապասով",
+    "price": 800,
+    "image": "/catalog-images/image119.jpg"
+  },
+  {
+    "id": 117,
+    "name": "Դանակ գրասենյակաին 25 մմ գունավոր",
+    "price": 1100,
+    "image": "/catalog-images/image142.jpg"
+  },
+  {
+    "id": 118,
+    "name": "Մատիտ շինարարական 1*10",
+    "price": 800,
+    "image": "/catalog-images/image90.jpg"
+  },
+  {
+    "id": 119,
+    "name": "Մառկեռ սև յուղաներկ հատով",
+    "price": 500,
+    "image": "/catalog-images/image125.jpg"
+  },
+  {
+    "id": 120,
+    "name": "Մառկեռ սպիտակ յուղաներկ 1*10",
+    "price": 4000,
+    "image": "/catalog-images/image87.jpg"
+  },
+  {
+    "id": 121,
+    "name": "Մառկեռ սև երկկողմանի",
+    "price": 1000,
+    "image": "/catalog-images/image93.jpg"
+  },
+  {
+    "id": 122,
+    "name": "Մուրճ LIT 500 գր պլաստմասսե բռնակ",
+    "price": 3600,
+    "image": "/catalog-images/image143.jpg"
+  },
+  {
+    "id": 123,
+    "name": "Մուրճ LIT 800 գր պլաստմասսե բռնակ",
+    "price": 4000,
+    "image": "/catalog-images/image92.jpg"
+  },
+  {
+    "id": 124,
+    "name": "Մուրճ փայտե պոչ 300գր",
+    "price": 1600,
+    "image": "/catalog-images/image95.jpg"
+  },
+  {
+    "id": 125,
+    "name": "Մուրճ փայտե պոչ 500գր",
+    "price": 2400,
+    "image": "/catalog-images/image95.jpg"
+  },
+  {
+    "id": 126,
+    "name": "Մուրճ փայտե պոչ 800գր",
+    "price": 3000,
+    "image": "/catalog-images/image95.jpg"
+  },
+  {
+    "id": 127,
+    "name": "Մուրճ փայտե պոչ․ 1000գր",
+    "price": 4000,
+    "image": "/catalog-images/image95.jpg"
+  },
+  {
+    "id": 128,
+    "name": "Մուրճ ռետինե 500գր սև-սպիտակ",
+    "price": 2800,
+    "image": "/catalog-images/image97.jpg"
+  },
+  {
+    "id": 129,
+    "name": "Մուրճ ռետւնե 750գր սև-սպիտակ",
+    "price": 3200,
+    "image": "/catalog-images/image97.jpg"
+  },
+  {
+    "id": 130,
+    "name": "Մուրճ ռետւնե,1000գր սև-սպիտակ",
+    "price": 4000,
+    "image": "/catalog-images/image97.jpg"
+  },
+  {
+    "id": 131,
+    "name": "Մուրճ ռետինե 500գր փայտե պոչ",
+    "price": 2200,
+    "image": "/catalog-images/image102.jpg"
+  },
+  {
+    "id": 132,
+    "name": "Մուրճ ռետինե 750գր փայտե պոչ",
+    "price": 3200,
+    "image": "/catalog-images/image102.jpg"
+  },
+  {
+    "id": 133,
+    "name": "Մուրճ ռետինե,1000գր փայտե պոչ",
+    "price": 3800,
+    "image": "/catalog-images/image102.jpg"
+  },
+  {
+    "id": 134,
+    "name": "Վալիկի զապաս <սպիտակ> 100մմ",
+    "price": 200,
+    "image": "/catalog-images/image105.png"
+  },
+  {
+    "id": 135,
+    "name": "Վալիկի զապաս 100մմ <միկրոֆիբրա բեժ> China",
+    "price": 200,
+    "image": "/catalog-images/image127.jpg"
+  },
+  {
+    "id": 136,
+    "name": "Վալիկի զապաս 100մմ <գծավոր> China",
+    "price": 200,
+    "image": "/catalog-images/image111.jpg"
+  },
+  {
+    "id": 137,
+    "name": "Ստեպլեր LIT",
+    "price": 3800,
+    "image": "/catalog-images/image94.jpg"
+  },
+  {
+    "id": 138,
+    "name": "Ռուլետկա /գեոդիզական 30մ MST",
+    "price": 3500,
+    "image": "/catalog-images/image99.jpg"
+  },
+  {
+    "id": 139,
+    "name": "Վալիկի զապաս 250մմ <կապույտ>",
+    "price": 1000,
+    "image": "/catalog-images/image167.jpg"
+  },
+  {
+    "id": 140,
+    "name": "Վալիկի զապաս 250մմ <կանաչ>",
+    "price": 1000,
+    "image": "/catalog-images/image103.jpg"
+  },
+  {
+    "id": 141,
+    "name": "Վալիկի զապաս 250մմ սպիտակ <353>",
+    "price": 1300,
+    "image": "/catalog-images/image98.jpg"
+  },
+  {
+    "id": 142,
+    "name": "Վալիկի զապաս 250մմ <միատոն կանաչ>",
+    "price": 1400,
+    "image": "/catalog-images/image100.jpg"
+  },
+  {
+    "id": 143,
+    "name": "Վալիկի զապաս 250մմ <դեղին>",
+    "price": 1000,
+    "image": "/catalog-images/image107.jpg"
+  },
+  {
+    "id": 144,
+    "name": "Վալիկի տելեսկոպիկ բռնակ 2,0 մ հզորացված",
+    "price": 1600,
+    "image": "/catalog-images/image101.jpg"
+  },
+  {
+    "id": 145,
+    "name": "Վալիկի տելեսկոպիկ բռնակ 3,0 մ հզորացված",
+    "price": 2200,
+    "image": "/catalog-images/image101.jpg"
+  },
+  {
+    "id": 146,
+    "name": "Վալիկի բռնակ 10-50 սմ <ԵՐԿԱՐ>",
+    "price": 400,
+    "image": "/catalog-images/image106.jpg"
+  },
+  {
+    "id": 147,
+    "name": "Վալիկի բռնակ 250մմ",
+    "price": 800,
+    "image": "/catalog-images/image106.jpg"
+  },
+  {
+    "id": 148,
+    "name": "Գլանակ ներկի Валик 250мм",
+    "price": 1000,
+    "image": "/catalog-images/image108.jpg"
+  },
+  {
+    "id": 149,
+    "name": "Կողպեք կախովի 60 մմ <L> ՉԱԶ կարմիր",
+    "price": 2000,
+    "image": "/catalog-images/image148.jpg"
+  },
+  {
+    "id": 150,
+    "name": "Կողպեք կախովի 80մմ ՉԱԶ RUSSIA",
+    "price": 2800,
+    "image": "/catalog-images/image110.jpg"
+  },
+  {
+    "id": 151,
+    "name": "Կողպեք կախովի 40մմ <Էքստրա>",
+    "price": 700,
+    "image": "/catalog-images/image139.png"
+  },
+  {
+    "id": 152,
+    "name": "Կողպեք կախովի 50մմ <Էքստրա>",
+    "price": 900,
+    "image": "/catalog-images/image148.jpg"
+  },
+  {
+    "id": 153,
+    "name": "Շեստիգրաննիկի հավակածու,աստղաձև",
+    "price": 2400,
+    "image": "/catalog-images/image137.jpg"
+  },
+  {
+    "id": 154,
+    "name": "Շեստիգրաննիկի հավաքածու",
+    "price": 2400,
+    "image": "/catalog-images/image121.jpg"
+  },
+  {
+    "id": 155,
+    "name": "Միջուկ Կողպեքի 70մմ",
+    "price": 1800,
+    "image": "/catalog-images/image104.png"
+  },
+  {
+    "id": 156,
+    "name": "Միջուկ Կողպեքի 80մմ",
+    "price": 2000,
+    "image": "/catalog-images/image104.png"
+  },
+  {
+    "id": 157,
+    "name": "Միջուկ Կողպեքի 90մմ",
+    "price": 2200,
+    "image": "/catalog-images/image104.png"
+  },
+  {
+    "id": 158,
+    "name": "Շեստիգրաննիկի հավաքածու, կարճ",
+    "price": 2000,
+    "image": "/catalog-images/image114.jpg"
+  },
+  {
+    "id": 159,
+    "name": "Միջուկ Կողպեքի 70մմ ֆիկսատորով SPARK LUX",
+    "price": 2400,
+    "image": "/catalog-images/image153.jpg"
+  },
+  {
+    "id": 160,
+    "name": "Միջուկ Կողպեքի 80մմ ֆիկսատորով SPARK LUX",
+    "price": 2500,
+    "image": "/catalog-images/image153.jpg"
+  },
+  {
+    "id": 161,
+    "name": "Միջուկ Կողպեքի 90մմ ՇՏՐԻԽ",
+    "price": 2800,
+    "image": "/catalog-images/image115.jpg"
+  },
+  {
+    "id": 162,
+    "name": "Ռուլետկա,ավստոպ մաստեռ 009-3մ*19մմ",
+    "price": 1200,
+    "image": "/catalog-images/image112.jpg"
+  },
+  {
+    "id": 163,
+    "name": "Ռուլետկա,ավտստոպ մաստեռ 009-5մ*25մմ",
+    "price": 1600,
+    "image": "/catalog-images/image112.jpg"
+  },
+  {
+    "id": 164,
+    "name": "Ռուլետկա/ավտստոպ մաստեռ 009-7,5մ*25մմ",
+    "price": 2300,
+    "image": "/catalog-images/image112.jpg"
+  },
+  {
+    "id": 165,
+    "name": "Ռուլետկա/ավտստոպ մաստեռ,009-10մ*25մմ",
+    "price": 3000,
+    "image": "/catalog-images/image112.jpg"
+  },
+  {
+    "id": 166,
+    "name": "Պտուտակ գիպսակարտոն 3,5* 25սմ",
+    "price": 2500,
+    "image": "/catalog-images/image164.jpg"
+  },
+  {
+    "id": 167,
+    "name": "Պտուտակ փայտե 3,5* 35մմ",
+    "price": 2500,
+    "image": "/catalog-images/image117.jpg"
+  },
+  {
+    "id": 168,
+    "name": "Պտուտակ փայտե 3,5* 45սմ",
+    "price": 2500,
+    "image": "/catalog-images/image182.jpg"
+  },
+  {
+    "id": 169,
+    "name": "Պտուտակ փայտե 3,5* 51սմ",
+    "price": 2500,
+    "image": "/catalog-images/image186.jpg"
+  },
+  {
+    "id": 170,
+    "name": "Պտուտակ փայտե, 4,8* 100սմ",
+    "price": 2500,
+    "image": "/catalog-images/image145.jpg"
+  },
+  {
+    "id": 171,
+    "name": "Սկոբ 6մմ",
+    "price": 400,
+    "image": "/catalog-images/image185.jpg"
+  },
+  {
+    "id": 172,
+    "name": "Սկոբ 8մմ LIT",
+    "price": 400,
+    "image": "/catalog-images/image159.jpg"
+  },
+  {
+    "id": 173,
+    "name": "Սկոբ․ 10մմ",
+    "price": 400,
+    "image": "/catalog-images/image133.jpg"
+  },
+  {
+    "id": 174,
+    "name": "Սկոբ․ 12մմ",
+    "price": 400,
+    "image": "/catalog-images/image140.jpg"
+  },
+  {
+    "id": 175,
+    "name": "Բիթեր տանիքի 8*65 մմ",
+    "price": 2000,
+    "image": "/catalog-images/image179.jpg"
+  },
+  {
+    "id": 176,
+    "name": "Բիթեր տանիքի ․10*65 մմ",
+    "price": 2200,
+    "image": "/catalog-images/image144.jpg"
+  },
+  {
+    "id": 177,
+    "name": "Պտուտակահանի գլխիկ մագնիսով PH2 50մմ",
+    "price": 2000,
+    "image": "/catalog-images/image136.jpg"
+  },
+  {
+    "id": 178,
+    "name": "Պտուտակահանի գլխիկ PH2 ստոպ <MTV>",
+    "price": 1100,
+    "image": "/catalog-images/image124.jpg"
+  },
+  {
+    "id": 179,
+    "name": "Գայլիկոն <սվեռլո> , 4-32 աստիճաններով",
+    "price": 2500,
+    "image": "/catalog-images/image120.jpg"
+  },
+  {
+    "id": 180,
+    "name": "Պտուտակահանների հավաքածու <կապույտ>",
+    "price": 3000,
+    "image": "/catalog-images/image131.jpg"
+  },
+  {
+    "id": 181,
+    "name": "Պտուտակահանների հավաքածու <օռանժ>",
+    "price": 2800,
+    "image": "/catalog-images/image123.jpg"
+  },
+  {
+    "id": 182,
+    "name": "Պտուտակահան բիտերով ճկուն երկարացումով,հավաքածու",
+    "price": 4300,
+    "image": "/catalog-images/image150.jpg"
+  },
+  {
+    "id": 183,
+    "name": "փորվածք մետաղի 2,0 մմ *10 հատ<սվեռլո>",
+    "price": 2000,
+    "image": "/catalog-images/image128.jpg"
+  },
+  {
+    "id": 184,
+    "name": "փորվածք մետաղի 2,5 մմ *10 հատ< սվեռլո>",
+    "price": 2200,
+    "image": "/catalog-images/image138.jpg"
+  },
+  {
+    "id": 185,
+    "name": "փորվածք մետաղի 3,0 մմ *10 հատ< սվեռլո>",
+    "price": 2300,
+    "image": "/catalog-images/image129.jpg"
+  },
+  {
+    "id": 186,
+    "name": "Փորվածք մետաղի 3,5մմ*10 հատ <սվեռլո>",
+    "price": 2400,
+    "image": "/catalog-images/image129.jpg"
+  },
+  {
+    "id": 187,
+    "name": "Փորվածք մետաղի 4,0մմ*10 հատ <սվեռլո>",
+    "price": 2500,
+    "image": "/catalog-images/image129.jpg"
+  },
+  {
+    "id": 188,
+    "name": "Փորվածք մետաղի 4,2մմ*10 հատ <սվեռլո>",
+    "price": 2700,
+    "image": "/catalog-images/image129.jpg"
+  },
+  {
+    "id": 189,
+    "name": "Փորվածք մետաղի 4,5մմ*10 հատ <սվեռլո>",
+    "price": 2700,
+    "image": "/catalog-images/image129.jpg"
+  },
+  {
+    "id": 190,
+    "name": "Փորվածք մետաղի 4,8մմ*10 հատ <սվեռլո>",
+    "price": 3000,
+    "image": "/catalog-images/image129.jpg"
+  },
+  {
+    "id": 191,
+    "name": "Փորվածք մետաղի 5,0մմ*10 հատ <սվեռլո>",
+    "price": 3200,
+    "image": "/catalog-images/image129.jpg"
+  },
+  {
+    "id": 192,
+    "name": "Փորվածք մետաղի 6,0մմ*10 հատ <սվեռլո>",
+    "price": 3300,
+    "image": "/catalog-images/image129.jpg"
+  },
+  {
+    "id": 193,
+    "name": "Գայլիկոն<սվեռլո> 6 հատ կոմպլեկտ",
+    "price": 4000,
+    "image": "/catalog-images/image126.jpg"
+  },
+  {
+    "id": 194,
+    "name": "Փորվածք ապակու և սալիկի 6մմ",
+    "price": 1300,
+    "image": "/catalog-images/image134.jpg"
+  },
+  {
+    "id": 195,
+    "name": "Փորվածք ապակու և սալիկի 8մմ",
+    "price": 1500,
+    "image": "/catalog-images/image130.jpg"
+  },
+  {
+    "id": 196,
+    "name": "Փորվածք փայտե <հավաքածու> 10-25",
+    "price": 2000,
+    "image": "/catalog-images/image130.jpg"
+  },
+  {
+    "id": 197,
+    "name": "Փորվածք Ֆորսթների 35 մմ <LAZER LINE>",
+    "price": 1500,
+    "image": "/catalog-images/image135.jpg"
+  },
+  {
+    "id": 198,
+    "name": "Փորվածք բետոնե SDS+ 6*110",
+    "price": 400,
+    "image": "/catalog-images/image173.jpg"
+  },
+  {
+    "id": 199,
+    "name": "Փորվածք բետոնե 6*160 խաչաձև",
+    "price": 800,
+    "image": "/catalog-images/image152.jpg"
+  },
+  {
+    "id": 200,
+    "name": "Փորվածք բետոնե SDS+ 6*160մմ",
+    "price": 600,
+    "image": "/catalog-images/image141.jpg"
+  },
+  {
+    "id": 201,
+    "name": "Փորվածք բետոնե -8*160",
+    "price": 700,
+    "image": "/catalog-images/image147.jpg"
+  },
+  {
+    "id": 202,
+    "name": "Փորվածք բետոնե SDS+ 10*160",
+    "price": 800,
+    "image": "/catalog-images/image141.jpg"
+  },
+  {
+    "id": 203,
+    "name": "Փորվածք բետոնե, SDS+ 6*210 մմ",
+    "price": 1000,
+    "image": "/catalog-images/image149.jpg"
+  },
+  {
+    "id": 204,
+    "name": "Փորվածք բետոնե,SDS+ 8*210 մմ",
+    "price": 1200,
+    "image": "/catalog-images/image162.jpg"
+  },
+  {
+    "id": 205,
+    "name": "Պատրոն դռելի պոխակերպիչով,սև",
+    "price": 2600,
+    "image": "/catalog-images/image156.jpg"
+  },
+  {
+    "id": 206,
+    "name": "Կորոնկա փայտե 8 հատ․ հավաքածու",
+    "price": 4200,
+    "image": "/catalog-images/image158.jpg"
+  },
+  {
+    "id": 207,
+    "name": "Կորոնկա ալմաստե սալիկի 30 մմ ZHWEI",
+    "price": 3900,
+    "image": "/catalog-images/image154.jpg"
+  },
+  {
+    "id": 208,
+    "name": "Կորոնկա ալմաստե սալիկի 50 մմ ZHWEI",
+    "price": 5200,
+    "image": "/catalog-images/image155.jpg"
+  },
+  {
+    "id": 209,
+    "name": "Կորոնկա ալմաստե սալիկի 68 մմ ZHWEI",
+    "price": 6800,
+    "image": "/catalog-images/image151.jpg"
+  },
+  {
+    "id": 210,
+    "name": "Կորոնկա փայտե 9 հատ․ հավաքածու",
+    "price": 3200,
+    "image": "/catalog-images/image191.jpg"
+  },
+  {
+    "id": 211,
+    "name": "Հատիչ լեն <Զուբիլ> SDS 14*250",
+    "price": 1250,
+    "image": "/catalog-images/image157.jpg"
+  },
+  {
+    "id": 212,
+    "name": "Հատիչ նեղ <Զուբիլ> SDS 14*250",
+    "price": 1450,
+    "image": "/catalog-images/image188.jpg"
+  },
+  {
+    "id": 213,
+    "name": "Հատիչ սուր <Զուբիլ> SDS 14*250",
+    "price": 1450,
+    "image": "/catalog-images/image160.jpg"
+  },
+  {
+    "id": 214,
+    "name": "Կորոնկա բետոնի 68մմ",
+    "price": 5500,
+    "image": "/catalog-images/image208.jpg"
+  },
+  {
+    "id": 215,
+    "name": "Հարիչ միքսեռի 120x500մմ",
+    "price": 1600,
+    "image": "/catalog-images/image178.jpg"
+  },
+  {
+    "id": 216,
+    "name": "Հարիչ միքսեռի SDS 120x500մմ",
+    "price": 2000,
+    "image": "/catalog-images/image169.jpg"
+  },
+  {
+    "id": 217,
+    "name": "Հարիչ միքսեռի Մ14 120-600մմ",
+    "price": 3500,
+    "image": "/catalog-images/image165.jpg"
+  },
+  {
+    "id": 218,
+    "name": "Հարիչ միքսեռի Մ14 140-600մմ",
+    "price": 4000,
+    "image": "/catalog-images/image221.jpg"
+  },
+  {
+    "id": 219,
+    "name": "Հարիչ միքսեռի Մ14,սպիրալ 120-600",
+    "price": 3500,
+    "image": "/catalog-images/image183.jpg"
+  },
+  {
+    "id": 220,
+    "name": "Հարիչ միքսեռի Մ14,սպիրալ 140-600",
+    "price": 3850,
+    "image": "/catalog-images/image260.jpg"
+  },
+  {
+    "id": 221,
+    "name": "Թեյնիկ Էլեկտրական 1,8 լ",
+    "price": 4000,
+    "image": "/catalog-images/image163.jpg"
+  },
+  {
+    "id": 222,
+    "name": "Թեյնիկ Էլեկտրական 2.0 լ",
+    "price": 4300,
+    "image": "/catalog-images/image163.jpg"
+  },
+  {
+    "id": 223,
+    "name": "Պլիտա խոհանոցաին 1 տեղ",
+    "price": 4250,
+    "image": "/catalog-images/image172.jpg"
+  },
+  {
+    "id": 224,
+    "name": "Զակլեպոչնիկ",
+    "price": 3000,
+    "image": "/catalog-images/image197.jpg"
+  },
+  {
+    "id": 225,
+    "name": "Մալուխաին կապ սպիտակ 150մմ",
+    "price": 450,
+    "image": "/catalog-images/image171.jpg"
+  },
+  {
+    "id": 226,
+    "name": "Մալուխաին կապ սպիտակ 200մմ",
+    "price": 600,
+    "image": "/catalog-images/image161.jpg"
+  },
+  {
+    "id": 227,
+    "name": "Մալուխաին կապ սպիտակ 250մմ",
+    "price": 850,
+    "image": "/catalog-images/image199.jpg"
+  },
+  {
+    "id": 228,
+    "name": "Մալուխաին կապ սպիտակ 300մմ",
+    "price": 950,
+    "image": "/catalog-images/image166.jpg"
+  },
+  {
+    "id": 229,
+    "name": "Մալուխաին կապ սպիտակ 400մմ",
+    "price": 1450,
+    "image": "/catalog-images/image193.jpg"
+  },
+  {
+    "id": 230,
+    "name": "Մալուխաին կապ սև 150մմ",
+    "price": 450,
+    "image": "/catalog-images/image217.jpg"
+  },
+  {
+    "id": 231,
+    "name": "Մալուխաին կապ սև 200մմ",
+    "price": 600,
+    "image": "/catalog-images/image170.jpg"
+  },
+  {
+    "id": 232,
+    "name": "Մալուխաին կապ սև 250մմ",
+    "price": 850,
+    "image": "/catalog-images/image176.png"
+  },
+  {
+    "id": 233,
+    "name": "Մալուխաին կապ սև 300մմ",
+    "price": 950,
+    "image": "/catalog-images/image235.jpg"
+  },
+  {
+    "id": 234,
+    "name": "Մալուխաին կապ սև 400մմ",
+    "price": 1500,
+    "image": "/catalog-images/image181.jpg"
+  },
+  {
+    "id": 235,
+    "name": "Պետլի, գրաֆիտ <5 աստղ>",
+    "price": 1400,
+    "image": "/catalog-images/image177.jpg"
+  },
+  {
+    "id": 236,
+    "name": "Պետլի, նիկել <5 աստղ>",
+    "price": 1400,
+    "image": "/catalog-images/image168.jpg"
+  },
+  {
+    "id": 237,
+    "name": "Պետլի, ոսկե <5 աստղ>",
+    "price": 1400,
+    "image": "/catalog-images/image230.jpg"
+  },
+  {
+    "id": 238,
+    "name": "Պետլի, սև <5 աստղ>",
+    "price": 1400,
+    "image": "/catalog-images/image222.jpg"
+  },
+  {
+    "id": 239,
+    "name": "Պետլի, սև նիկել <5 աստղ>",
+    "price": 1400,
+    "image": "/catalog-images/image192.jpg"
+  },
+  {
+    "id": 240,
+    "name": "Պետլի, սպիտակ <5 աստղ>",
+    "price": 1400,
+    "image": "/catalog-images/image175.jpg"
+  },
+  {
+    "id": 241,
+    "name": "Ժիլետ ռեֆլեկտիվ",
+    "price": 1000,
+    "image": "/catalog-images/image180.jpg"
+  },
+  {
+    "id": 243,
+    "name": "Ապակու կտրիչ",
+    "price": 1800,
+    "image": "/catalog-images/image184.jpg"
+  },
+  {
+    "id": 244,
+    "name": "Հատիչ․ ձեռքի․ <Զուբիլ>",
+    "price": 1400,
+    "image": "/catalog-images/image196.png"
+  },
+  {
+    "id": 245,
+    "name": "Վարդակ փականով 4 տեղ",
+    "price": 1500,
+    "image": "/catalog-images/image190.jpg"
+  },
+  {
+    "id": 246,
+    "name": "Վիլկա SPARK LUX",
+    "price": 700,
+    "image": "/catalog-images/image189.jpg"
+  },
+  {
+    "id": 247,
+    "name": "Սեղմիչ F N4 <ստրուբցինա>",
+    "price": 1200,
+    "image": "/catalog-images/image292.jpg"
+  },
+  {
+    "id": 248,
+    "name": "Սեղմիչ F N6 <ստրուբցինա>",
+    "price": 2900,
+    "image": "/catalog-images/image206.jpg"
+  },
+  {
+    "id": 249,
+    "name": "Սեղմիչ F N8 <ստրուբցինա>",
+    "price": 3000,
+    "image": "/catalog-images/image195.png"
+  },
+  {
+    "id": 250,
+    "name": "Ատրճանակ սիլիկոնե էլեկտրոկան 40 W",
+    "price": 2500,
+    "image": "/catalog-images/image201.jpg"
+  },
+  {
+    "id": 251,
+    "name": "Ատրճանակ սիլիկոնե էլեկտրոկան 60 W",
+    "price": 2800,
+    "image": "/catalog-images/image187.jpg"
+  },
+  {
+    "id": 252,
+    "name": "Վարդակ փականով 6 տեղ",
+    "price": 1600,
+    "image": "/catalog-images/image228.jpg"
+  },
+  {
+    "id": 253,
+    "name": "Վարդակ փականով 8 տեղ",
+    "price": 1800,
+    "image": "/catalog-images/image228.jpg"
+  },
+  {
+    "id": 254,
+    "name": "Բռնիչ վակուումային 2 տեղ (պլաստմասս)",
+    "price": 4000,
+    "image": "/catalog-images/image354.jpg"
+  },
+  {
+    "id": 255,
+    "name": "Ժապավեն կեռիկով 1,3 մ",
+    "price": 600,
+    "image": "/catalog-images/image198.jpg"
+  },
+  {
+    "id": 256,
+    "name": "Ժապավեն կեռիկով 1,6 մ",
+    "price": 900,
+    "image": "/catalog-images/image198.jpg"
+  },
+  {
+    "id": 257,
+    "name": "Տեստեր DT-830B",
+    "price": 3500,
+    "image": "/catalog-images/image194.jpg"
+  },
+  {
+    "id": 258,
+    "name": "Լամպ լարով, 5 մ (օռանժ)",
+    "price": 2500,
+    "image": "/catalog-images/image203.jpg"
+  },
+  {
+    "id": 259,
+    "name": "Լամպ լարով,10 մ (օռանժ)",
+    "price": 2800,
+    "image": "/catalog-images/image202.jpg"
+  },
+  {
+    "id": 260,
+    "name": "Բռնիչ վակուումային 1տեղ (պլաստմասս)",
+    "price": 2000,
+    "image": "/catalog-images/image205.jpg"
+  },
+  {
+    "id": 261,
+    "name": "Պրոժեկտոր ԼԵԴ 50 W",
+    "price": 4000,
+    "image": "/catalog-images/image204.png"
+  },
+  {
+    "id": 262,
+    "name": "Պրոժեկտոր ԼԵԴ.-100 W",
+    "price": 6900,
+    "image": "/catalog-images/image237.jpg"
+  },
+  {
+    "id": 263,
+    "name": "Դետեկտոր լարման LIT",
+    "price": 1800,
+    "image": "/catalog-images/image200.jpg"
+  },
+  {
+    "id": 264,
+    "name": "Մետլա <ԳԱՌԴԵՆԱ>",
+    "price": 2500,
+    "image": "/catalog-images/image244.png"
+  },
+  {
+    "id": 265,
+    "name": "Ակնոց պաշտպանիչ OQK-001 <ՊԱՆՈՐԱՆԱ>",
+    "price": 1500,
+    "image": "/catalog-images/image211.jpg"
+  },
+  {
+    "id": 266,
+    "name": "Հարթաչափ ալյումինի 40սմ",
+    "price": 2800,
+    "image": "/catalog-images/image214.jpg"
+  },
+  {
+    "id": 267,
+    "name": "Հարթաչափ ալյումինի 60սմ",
+    "price": 3600,
+    "image": "/catalog-images/image273.jpg"
+  },
+  {
+    "id": 268,
+    "name": "Հարթաչափ ալյումինի 80սմ",
+    "price": 4000,
+    "image": "/catalog-images/image273.jpg"
+  },
+  {
+    "id": 269,
+    "name": "Հարթաչափ ալյումինի․ 100սմ",
+    "price": 4700,
+    "image": "/catalog-images/image273.jpg"
+  },
+  {
+    "id": 270,
+    "name": "Հարթաչափ լազեռայն ոտքով",
+    "price": 32000,
+    "image": "/catalog-images/image213.jpg"
+  },
+  {
+    "id": 271,
+    "name": "Էլեկտրոդ MP ԱՐՍԵՆԱԼ 3,0 մմ (2,5)",
+    "price": 4500,
+    "image": "/catalog-images/image233.jpg"
+  },
+  {
+    "id": 272,
+    "name": "Բռնակ ավելի 150 սմ",
+    "price": 1000,
+    "image": "/catalog-images/image210.jpg"
+  },
+  {
+    "id": 273,
+    "name": "Քերիչ 900 մմ",
+    "price": 2850,
+    "image": "/catalog-images/image207.jpg"
+  },
+  {
+    "id": 274,
+    "name": "Հղկող սպունգ P80 (անկյունային)",
+    "price": 400,
+    "image": "/catalog-images/image209.jpg"
+  },
+  {
+    "id": 275,
+    "name": "Հղկող սպունգ. P100(անկյունային)",
+    "price": 400,
+    "image": "/catalog-images/image215.jpg"
+  },
+  {
+    "id": 276,
+    "name": "Հղկող սպունգ. P120 (անկյունային)",
+    "price": 400,
+    "image": "/catalog-images/image212.jpg"
+  },
+  {
+    "id": 277,
+    "name": "Հղկող սպունգ. P150 (անկյունային)",
+    "price": 400,
+    "image": "/catalog-images/image212.jpg"
+  },
+  {
+    "id": 278,
+    "name": "Հղկող սպունգ. P180 (անկյունային)",
+    "price": 400,
+    "image": "/catalog-images/image212.jpg"
+  },
+  {
+    "id": 279,
+    "name": "Հղկող սպունգ. P240 (անկյունային)",
+    "price": 400,
+    "image": "/catalog-images/image212.jpg"
+  },
+  {
+    "id": 280,
+    "name": "Հղկող սպունգ. P300 (անկյունային)",
+    "price": 400,
+    "image": "/catalog-images/image212.jpg"
+  },
+  {
+    "id": 281,
+    "name": "Հղկող սպունգ. P320 (անկյունային)",
+    "price": 400,
+    "image": "/catalog-images/image212.jpg"
+  },
+  {
+    "id": 282,
+    "name": "Հղկող սպունգ., P80",
+    "price": 400,
+    "image": "/catalog-images/image256.jpg"
+  },
+  {
+    "id": 283,
+    "name": "Հղկող սպունգ.P100",
+    "price": 400,
+    "image": "/catalog-images/image256.jpg"
+  },
+  {
+    "id": 284,
+    "name": "Հղկող սպունգ.P120",
+    "price": 400,
+    "image": "/catalog-images/image256.jpg"
+  },
+  {
+    "id": 285,
+    "name": "Հղկող սպունգ.P150",
+    "price": 400,
+    "image": "/catalog-images/image256.jpg"
+  },
+  {
+    "id": 286,
+    "name": "Հղկող սպունգ.P180",
+    "price": 400,
+    "image": "/catalog-images/image256.jpg"
+  },
+  {
+    "id": 287,
+    "name": "Հղկող սպունգ.P240",
+    "price": 400,
+    "image": "/catalog-images/image256.jpg"
+  },
+  {
+    "id": 288,
+    "name": "Հղկող սպունգ.P300",
+    "price": 400,
+    "image": "/catalog-images/image256.jpg"
+  },
+  {
+    "id": 289,
+    "name": "Հղկող սպունգ.P320",
+    "price": 400,
+    "image": "/catalog-images/image256.jpg"
+  },
+  {
+    "id": 290,
+    "name": "Գլանակ ներկի (Валик) 250мм սև սպունգ",
+    "price": 5000,
+    "image": "/catalog-images/image219.jpg"
+  },
+  {
+    "id": 291,
+    "name": "Ծեփիչ 150մմ էրգոնոմիկ բռնակ <ՄԱՍՏԵՐ>",
+    "price": 2300,
+    "image": "/catalog-images/image263.jpg"
+  },
+  {
+    "id": 292,
+    "name": "Ծեփիչ 200մմ էրգոնոմիկ բռնակ <ՄԱՍՏԵՐ>",
+    "price": 2400,
+    "image": "/catalog-images/image266.png"
+  },
+  {
+    "id": 293,
+    "name": "Ծեփիչ 250մմ էրգոնոմիկ բռնակ <ՄԱՍՏԵՐ>",
+    "price": 2800,
+    "image": "/catalog-images/image216.jpg"
+  },
+  {
+    "id": 294,
+    "name": "Ծեփիչ 300մմ էրգոնոմիկ բռնակ <ՄԱՍՏԵՐ>",
+    "price": 3000,
+    "image": "/catalog-images/image225.jpg"
+  },
+  {
+    "id": 295,
+    "name": "Ծեփիչ 350մմ էրգոնոմիկ բռնակ <ՄԱՍՏԵՐ>",
+    "price": 3500,
+    "image": "/catalog-images/image224.jpg"
+  },
+  {
+    "id": 296,
+    "name": "Ծեփիչ 450մմ էրգոնոմիկ բռնակ <ՄԱՍՏԵՐ>",
+    "price": 4200,
+    "image": "/catalog-images/image218.jpg"
+  },
+  {
+    "id": 297,
+    "name": "Կորոնկա ալմաստե 70մմ <առանց հարվածի>",
+    "price": 5800,
+    "image": "/catalog-images/image226.jpg"
+  },
+  {
+    "id": 298,
+    "name": "Վարդակ 1 տեղ <վերնադիր հողավոր>",
+    "price": 600,
+    "image": "/catalog-images/image220.jpg"
+  },
+  {
+    "id": 299,
+    "name": "Մալա գյաջի պլաստիկ 140-280 մմ <ԻՆՏԵԿ>",
+    "price": 1100,
+    "image": "/catalog-images/image223.jpg"
+  },
+  {
+    "id": 300,
+    "name": "Ծեփիչ-պրավիլո 600 <Մաստեր>",
+    "price": 4300,
+    "image": "/catalog-images/image229.jpg"
+  },
+  {
+    "id": 301,
+    "name": "Ծեփիչ-պրավիլո 800 <Մաստեր>",
+    "price": 5800,
+    "image": "/catalog-images/image231.jpg"
+  },
+  {
+    "id": 302,
+    "name": "Պատրոն էլեկտրական E 27, կերամիկա",
+    "price": 300,
+    "image": "/catalog-images/image234.jpg"
+  },
+  {
+    "id": 303,
+    "name": "Անջատիչ 1-ստեղնանի (արտաքին)",
+    "price": 500,
+    "image": "/catalog-images/image236.jpg"
+  },
+  {
+    "id": 304,
+    "name": "Վարդակ ԵՌԱԿՈՂՄ",
+    "price": 1300,
+    "image": "/catalog-images/image342.jpg"
+  },
+  {
+    "id": 305,
+    "name": "Վարդակ 2 տեղ <վերնադիր հողավոր>",
+    "price": 1100,
+    "image": "/catalog-images/image257.jpg"
+  },
+  {
+    "id": 306,
+    "name": "Մալա գյաջի ֆիբեր․բռնակ 120*280 մմ JcTop<ատամնավոր>",
+    "price": 3200,
+    "image": "/catalog-images/image227.jpg"
+  },
+  {
+    "id": 307,
+    "name": "Գլխիկներ տորցեվային+տրեշետկա-12 հատ․ 64#",
+    "price": 5000,
+    "image": "/catalog-images/image240.jpg"
+  },
+  {
+    "id": 308,
+    "name": "Պտուտակահանի գլխիկ 7 հատ․ հավ․ ԱՍՏՂ <ZHWEI>",
+    "price": 3500,
+    "image": "/catalog-images/image279.jpg"
+  },
+  {
+    "id": 309,
+    "name": "Պտուտակագան ԴԵՂԻՆ <562>",
+    "price": 650,
+    "image": "/catalog-images/image232.jpg"
+  },
+  {
+    "id": 310,
+    "name": "Դիսկ սղոցային 125 մմ (48 ատամ)",
+    "price": 2000,
+    "image": "/catalog-images/image239.jpg"
+  },
+  {
+    "id": 311,
+    "name": "Բիտերի տորցեվային գլխիկներով 5մմ-13մմ",
+    "price": 2000,
+    "image": "/catalog-images/image246.jpg"
+  },
+  {
+    "id": 312,
+    "name": "Հարթաշուրթ 160մմ <пассатижи> WOLF",
+    "price": 4000,
+    "image": "/catalog-images/image362.jpg"
+  },
+  {
+    "id": 313,
+    "name": "Հարթաշուրթ 180մմ <пассатижи> WOLF",
+    "price": 4500,
+    "image": "/catalog-images/image290.jpg"
+  },
+  {
+    "id": 314,
+    "name": "Ծեփիչ .100մմ <Շպակլի> ֆիբեր բռնակ",
+    "price": 500,
+    "image": "/catalog-images/image255.jpg"
+  },
+  {
+    "id": 315,
+    "name": "Խոզանակների ձեռքի 3 հատ հավաքածու",
+    "price": 1500,
+    "image": "/catalog-images/image249.jpg"
+  },
+  {
+    "id": 316,
+    "name": "Ավել պոլիպրոպիլեն",
+    "price": 2200,
+    "image": "/catalog-images/image245.jpg"
+  },
+  {
+    "id": 317,
+    "name": "Ջրային ձգվող խողովակ<շլանգ> ատրճանակով 22,5 մ",
+    "price": 4300,
+    "image": "/catalog-images/image253.jpg"
+  },
+  {
+    "id": 318,
+    "name": "Վալիկի զապաս 100մմ <սպունգ սպիտակ> China",
+    "price": 300,
+    "image": "/catalog-images/image243.jpg"
+  },
+  {
+    "id": 319,
+    "name": "Գլանակ ներկի 100 мм <սպիտակ սպունգ> China",
+    "price": 600,
+    "image": "/catalog-images/image242.jpg"
+  },
+  {
+    "id": 320,
+    "name": "Ցելոֆան ժապավենով 2,7*20մ",
+    "price": 2000,
+    "image": "/catalog-images/image250.jpg"
+  },
+  {
+    "id": 321,
+    "name": "Ավել հատակի 30 սմ",
+    "price": 3000,
+    "image": "/catalog-images/image360.jpg"
+  },
+  {
+    "id": 322,
+    "name": "Հղկող մեքենա 125 մմ 700 W-1200 W",
+    "price": 20000,
+    "image": "/catalog-images/image247.jpg"
+  },
+  {
+    "id": 323,
+    "name": "Սղոց անկյունային պլաստմասե պարագայով 300մմ DYLLU DTHW2112",
+    "price": 3500,
+    "image": "/catalog-images/image238.jpg"
+  },
+  {
+    "id": 324,
+    "name": "Սղոց ձեռքի կորաձև կտրող 300մմ DYLLU DTHW6G12",
+    "price": 2000,
+    "image": "/catalog-images/image254.jpg"
+  },
+  {
+    "id": 325,
+    "name": "Նրբասղոց ձեռքի կարգավորվող 200-300մմ DYLLU DTHF3110",
+    "price": 2100,
+    "image": "/catalog-images/image241.jpg"
+  },
+  {
+    "id": 326,
+    "name": "Դանակ նրբասղոցի 300մմ DYLLU DTHB1H18",
+    "price": 250,
+    "image": "/catalog-images/image268.png"
+  },
+  {
+    "id": 327,
+    "name": "Աքցան համակցված 160մմ DYLLU DTPL1926",
+    "price": 2200,
+    "image": "/catalog-images/image264.jpg"
+  },
+  {
+    "id": 328,
+    "name": "Աքցան համակցված փոքր 115մմ DYLLU DTPL0951",
+    "price": 1700,
+    "image": "/catalog-images/image248.jpg"
+  },
+  {
+    "id": 329,
+    "name": "Աքցան մետաղալար կտրող փոքր 115մմ DYLLU DTPL0952",
+    "price": 1700,
+    "image": "/catalog-images/image252.jpg"
+  },
+  {
+    "id": 330,
+    "name": "Կլորաշուրթ աքցան փոքր 115մմ DYLLU DTPL0956",
+    "price": 1700,
+    "image": "/catalog-images/image262.jpg"
+  },
+  {
+    "id": 331,
+    "name": "Աքցանների հավաքածու 5 հատ 115մմ DYLLU DTPS1615",
+    "price": 8000,
+    "image": "/catalog-images/image251.jpg"
+  },
+  {
+    "id": 332,
+    "name": "Աքցան սահող միացումների 200մմ DYLLU DTPL6408",
+    "price": 2200,
+    "image": "/catalog-images/image261.jpg"
+  },
+  {
+    "id": 333,
+    "name": "Աքցան արմատուրայի 200մմ DYLLU DTPL8908",
+    "price": 2900,
+    "image": "/catalog-images/image258.jpg"
+  },
+  {
+    "id": 334,
+    "name": "Մաքրիչ լարի 180մմ DYLLU DTPL5607",
+    "price": 2100,
+    "image": "/catalog-images/image259.jpg"
+  },
+  {
+    "id": 335,
+    "name": "Մաքրիչ լարի215մմ DYLLU DTPL5685",
+    "price": 3300,
+    "image": "/catalog-images/image281.jpg"
+  },
+  {
+    "id": 336,
+    "name": "Կտրիչ լարի 200մմ DYLLU DTCT1908",
+    "price": 2700,
+    "image": "/catalog-images/image267.jpg"
+  },
+  {
+    "id": 337,
+    "name": "Կտրիչ ՊՎՔ խողովակի 3-35մմ DYLLU DTPC54636",
+    "price": 3000,
+    "image": "/catalog-images/image265.jpg"
+  },
+  {
+    "id": 338,
+    "name": "Բանալի խողովակի 90° 1\" DYLLU DTPW2101",
+    "price": 5000,
+    "image": "/catalog-images/image315.jpg"
+  },
+  {
+    "id": 339,
+    "name": "Մուրճ գնդիկավոր 220գր DYLLU DTHM53D8",
+    "price": 2600,
+    "image": "/catalog-images/image271.jpg"
+  },
+  {
+    "id": 340,
+    "name": "Մուրճ ռետինե 450գր DYLLU DTHM7304",
+    "price": 4900,
+    "image": "/catalog-images/image272.jpg"
+  },
+  {
+    "id": 341,
+    "name": "Մուրճ ռետինե 450գր DYLLU DTMB7302",
+    "price": 2000,
+    "image": "/catalog-images/image306.jpg"
+  },
+  {
+    "id": 342,
+    "name": "Ռանդա 163մմ DYLLU DTTB1101",
+    "price": 2700,
+    "image": "/catalog-images/image269.jpg"
+  },
+  {
+    "id": 343,
+    "name": "Բանալի կարգավորվող 150մմ DYLLU DTAW1106",
+    "price": 2100,
+    "image": "/catalog-images/image276.jpg"
+  },
+  {
+    "id": 344,
+    "name": "Բանալի կարգավորվող 200մմ DYLLU DTAW5108",
+    "price": 3200,
+    "image": "/catalog-images/image285.jpg"
+  },
+  {
+    "id": 345,
+    "name": "Գլխիկների հավաքածու 1/4\" 10 հատ 5-14մմ DYLLU DTST4410",
+    "price": 3600,
+    "image": "/catalog-images/image274.jpg"
+  },
+  {
+    "id": 346,
+    "name": "Գլխիկների հավաքածու վեցանկյուն 10 հատ 1/2\" 10-24մմ DYLLU DTST2410",
+    "price": 7750,
+    "image": "/catalog-images/image280.jpg"
+  },
+  {
+    "id": 347,
+    "name": "Չափիչ ժապավեն պողպատե 3մ DYLLU DTMT1210M",
+    "price": 1500,
+    "image": "/catalog-images/image288.jpg"
+  },
+  {
+    "id": 348,
+    "name": "Քանոն 150մմ DYLLU DTRU1315",
+    "price": 500,
+    "image": "/catalog-images/image270.jpg"
+  },
+  {
+    "id": 349,
+    "name": "Հարթաչափ 60սմ DYLLU DTSL2G60",
+    "price": 4800,
+    "image": "/catalog-images/image283.jpg"
+  },
+  {
+    "id": 350,
+    "name": "Հարթաչափ 100սմ DYLLU DTSL2G100",
+    "price": 5700,
+    "image": "/catalog-images/image286.jpg"
+  },
+  {
+    "id": 351,
+    "name": "Հարթաչափ 40սմ DYLLU DTSL1G40",
+    "price": 6500,
+    "image": "/catalog-images/image284.png"
+  },
+  {
+    "id": 352,
+    "name": "Ինդիկատոր Φ4x190մմ DYLLU DTTP1904",
+    "price": 700,
+    "image": "/catalog-images/image278.jpg"
+  },
+  {
+    "id": 353,
+    "name": "Ծեփիչների հավաքածու պլաստիկ 50-100մմ DYLLU DTPT3133",
+    "price": 1000,
+    "image": "/catalog-images/image277.jpg"
+  },
+  {
+    "id": 354,
+    "name": "Ծեփիչ 50մմ DYLLU DTPT1302",
+    "price": 1000,
+    "image": "/catalog-images/image295.jpg"
+  },
+  {
+    "id": 355,
+    "name": "Ծեփիչ 150մմ DYLLU DTPT1306",
+    "price": 1400,
+    "image": "/catalog-images/image275.jpg"
+  },
+  {
+    "id": 356,
+    "name": "Ծեփիչ հարթեցնող 280x120մմ DYLLU DTPE2912",
+    "price": 3300,
+    "image": "/catalog-images/image389.jpg"
+  },
+  {
+    "id": 357,
+    "name": "Ծեփիչ սվաղի 100x125մմ DYLLU DTPE6302",
+    "price": 2800,
+    "image": "/catalog-images/image299.jpg"
+  },
+  {
+    "id": 358,
+    "name": "Կտրիչ բետոնե եզրերի 150x95x100մմ DYLLU DTPE4315",
+    "price": 2800,
+    "image": "/catalog-images/image301.jpg"
+  },
+  {
+    "id": 359,
+    "name": "Ֆրեզեր բետոնի եզրերի 175x77x80մմ DYLLU DTPE3317",
+    "price": 3200,
+    "image": "/catalog-images/image282.jpg"
+  },
+  {
+    "id": 360,
+    "name": "Վրձիններ նկարչական 10 հատ 12-19մմ",
+    "price": 2900,
+    "image": "/catalog-images/image305.jpg"
+  },
+  {
+    "id": 361,
+    "name": "Ներկագլան 230մմ DYLLU DTCB5901",
+    "price": 2700,
+    "image": "/catalog-images/image296.jpg"
+  },
+  {
+    "id": 362,
+    "name": "Ներկագլանների հավաքածու 4-ը 1-ում 297x145մմ ներքին հարդարման համար սկուտեղով DYLLU DTCB3H34",
+    "price": 1500,
+    "image": "/catalog-images/image348.png"
+  },
+  {
+    "id": 363,
+    "name": "Թևիկ խառնիչի 400x80մմ DYLLU DTXE2308",
+    "price": 1900,
+    "image": "/catalog-images/image287.jpg"
+  },
+  {
+    "id": 364,
+    "name": "Սիլիկոն հերմետիկացման համար սպիտակ 300մլ",
+    "price": 1000,
+    "image": "/catalog-images/image300.jpg"
+  },
+  {
+    "id": 365,
+    "name": "Սիլիկոն հերմետիկացման համար սև 300մլ",
+    "price": 1000,
+    "image": "/catalog-images/image298.jpg"
+  },
+  {
+    "id": 366,
+    "name": "Սիլիկոն հերմետիկացման համար սպիտակ 300մլ",
+    "price": 1000,
+    "image": "/catalog-images/image326.jpg"
+  },
+  {
+    "id": 367,
+    "name": "Գործիքների գոգնոց 52x55մմ DYLLU DTTG6102",
+    "price": 4800,
+    "image": "/catalog-images/image294.jpg"
+  },
+  {
+    "id": 368,
+    "name": "Շնչադիմակ DYLLU DTRJ1501",
+    "price": 2300,
+    "image": "/catalog-images/image293.jpg"
+  },
+  {
+    "id": 369,
+    "name": "Սաղավարտ եռակցման DYLLU DTWH1301",
+    "price": 2000,
+    "image": "/catalog-images/image291.jpg"
+  },
+  {
+    "id": 370,
+    "name": "Ամրացուցիչ (խամուտ) 100-200մմ 200 հատ գունավոր DYLLU DTTE85521",
+    "price": 1700,
+    "image": "/catalog-images/image303.jpg"
+  },
+  {
+    "id": 371,
+    "name": "Սկավառակ ալմաստե տուրբո 115մմ DYLLU DTDC3K02",
+    "price": 2000,
+    "image": "/catalog-images/image289.jpg"
+  },
+  {
+    "id": 372,
+    "name": "Խոզանակների հավաքածու մետաղական 5 հատ 1\"-3\" DYLLU DTCE6401",
+    "price": 3400,
+    "image": "/catalog-images/image307.jpg"
+  },
+  {
+    "id": 373,
+    "name": "Խոզանակ նեյլոնե 50մմ DYLLU DTNY1401",
+    "price": 1300,
+    "image": "/catalog-images/image338.jpg"
+  },
+  {
+    "id": 374,
+    "name": "Խոզանակ նեյլոնե 75մմ DYLLU DTNY1402",
+    "price": 1900,
+    "image": "/catalog-images/image308.jpg"
+  },
+  {
+    "id": 375,
+    "name": "Խոզանակ նեյլոնե 75մմ DYLLU DTNY2401",
+    "price": 1400,
+    "image": "/catalog-images/image310.jpg"
+  },
+  {
+    "id": 376,
+    "name": "Խոզանակ նեյլոնե 100մմ DYLLU DTNY2402",
+    "price": 2100,
+    "image": "/catalog-images/image373.jpg"
+  },
+  {
+    "id": 377,
+    "name": "Խոզանակ նեյլոնե 25մմ DYLLU DTNY3601",
+    "price": 1100,
+    "image": "/catalog-images/image302.jpg"
+  },
+  {
+    "id": 378,
+    "name": "Պտուտակադարձիչ մարտկոցային 12Վ DYLLU DTCDS510",
+    "price": 15000,
+    "image": "/catalog-images/image297.jpg"
+  },
+  {
+    "id": 379,
+    "name": "USB մալուխ type-C - type-C 1մ DYLLU DTUB1502",
+    "price": 1000,
+    "image": "/catalog-images/image309.jpg"
+  },
+  {
+    "id": 380,
+    "name": "Ձողերի հավաքածու սիլիկոնե 14 հատ DYLLU DTGJ3510 7x100մմ",
+    "price": 900,
+    "image": "/catalog-images/image311.jpg"
+  },
+  {
+    "id": 381,
+    "name": "Սալիկի գայլիկոն 6*74մմ TACG210612",
+    "price": 2700,
+    "image": "/catalog-images/image313.jpg"
+  },
+  {
+    "id": 382,
+    "name": "Նրբասղոցի դանակներ փայտի 5հ TAC51144D",
+    "price": 1500,
+    "image": "/catalog-images/image304.jpg"
+  },
+  {
+    "id": 383,
+    "name": "Նրբասղոցի դանակներ մետաղի 5հ TAC51118A",
+    "price": 2700,
+    "image": "/catalog-images/image319.jpg"
+  },
+  {
+    "id": 384,
+    "name": "Հարվածային պտուտակադարձիչի գլխիկ PH2 150մմ TACIM71PH2150",
+    "price": 1300,
+    "image": "/catalog-images/image314.jpg"
+  },
+  {
+    "id": 385,
+    "name": "Հարվածային պտուտակադարձիչի գլխիկներ 2h PH2 25մմ TACIM71PH225",
+    "price": 1000,
+    "image": "/catalog-images/image317.jpg"
+  },
+  {
+    "id": 386,
+    "name": "Հարվածային պտուտակադարձիչի գլխիկ երկար PH2 200մմ TACIM71PH2200",
+    "price": 2000,
+    "image": "/catalog-images/image312.jpg"
+  },
+  {
+    "id": 387,
+    "name": "Պտուտակադարձիչի գլխիկ 10մմ TAC451016",
+    "price": 2300,
+    "image": "/catalog-images/image322.jpg"
+  },
+  {
+    "id": 388,
+    "name": "Կտրող և հղկող սկավառակների հավաքածու (6 միավոր) 76մմ DYLLU DTAC2L06",
+    "price": 3700,
+    "image": "/catalog-images/image372.jpg"
+  },
+  {
+    "id": 389,
+    "name": "Ծնկակալներ 200x170 մմ DYLLU DTKP2102",
+    "price": 3200,
+    "image": "/catalog-images/image336.jpg"
+  },
+  {
+    "id": 390,
+    "name": "Սղոց փայտի 300մմ THT59128B",
+    "price": 4400,
+    "image": "/catalog-images/image316.jpg"
+  },
+  {
+    "id": 391,
+    "name": "Ներկագլանի բռնիչ 230մմ THTCB096",
+    "price": 1300,
+    "image": "/catalog-images/image402.jpg"
+  },
+  {
+    "id": 392,
+    "name": "Ներկի գլանակ 230մմ THT85951",
+    "price": 1000,
+    "image": "/catalog-images/image327.jpg"
+  },
+  {
+    "id": 393,
+    "name": "Ձեռքի սղոց 150 մմ DYLLU DTHF1501",
+    "price": 900,
+    "image": "/catalog-images/image323.jpg"
+  },
+  {
+    "id": 394,
+    "name": "Ճկուն ձագար 2-ը 1-ում 145 մմ DYLLU DTUF1302",
+    "price": 1000,
+    "image": "/catalog-images/image318.png"
+  },
+  {
+    "id": 395,
+    "name": "Պլաստիկ ձագարների հավաքածու (4 միավոր) DYLLU DTUFS2304",
+    "price": 700,
+    "image": "/catalog-images/image321.jpg"
+  },
+  {
+    "id": 396,
+    "name": "Բահ պողպատե 1100 մմ DYLLU DTSE1327",
+    "price": 4700,
+    "image": "/catalog-images/image332.jpg"
+  },
+  {
+    "id": 397,
+    "name": "Գոգաթիավոր բահ պողպատե 1000 մմ DYLLU DTSE3314",
+    "price": 5200,
+    "image": "/catalog-images/image374.jpg"
+  },
+  {
+    "id": 398,
+    "name": "Փափուկ խոզանակների հավաքածու (2 միավոր) DYLLU DTND1401",
+    "price": 3500,
+    "image": "/catalog-images/image320.jpg"
+  },
+  {
+    "id": 399,
+    "name": "Պտուտակահան մարտկոցային 4Վ 4Նմ DYLLU DTCV4628",
+    "price": 9200,
+    "image": "/catalog-images/image337.png"
+  },
+  {
+    "id": 400,
+    "name": "Բաժակ ներկի 600մլ DYLLU DTNP1302",
+    "price": 800,
+    "image": "/catalog-images/image331.jpg"
+  },
+  {
+    "id": 401,
+    "name": "Հարթիչ ռետինե 280x140մմ DYLLU DTRN1328",
+    "price": 2300,
+    "image": "/catalog-images/image384.jpg"
+  },
+  {
+    "id": 402,
+    "name": "Հարթիչ ռետինե կարմիր 280x140մմ DYLLU DTRN3328",
+    "price": 3700,
+    "image": "/catalog-images/image343.jpg"
+  },
+  {
+    "id": 403,
+    "name": "Սղոցաձև ծակիչ ալմաստե 25մմ DYLLU DTKJ7625",
+    "price": 1800,
+    "image": "/catalog-images/image325.jpg"
+  },
+  {
+    "id": 404,
+    "name": "Սղոցաձև ծակիչ ալմաստե 32մմ DYLLU DTKJ7632",
+    "price": 2200,
+    "image": "/catalog-images/image328.jpg"
+  },
+  {
+    "id": 405,
+    "name": "Աքցան 200մմ 8՛՛ THT280806",
+    "price": 3600,
+    "image": "/catalog-images/image367.jpg"
+  },
+  {
+    "id": 406,
+    "name": "Հորիզոնաչափ՝ հզոր մագնիսներով DTSL3G80",
+    "price": 8500,
+    "image": "/catalog-images/image329.png"
+  },
+  {
+    "id": 407,
+    "name": "Սալիկի զանցքակալ DTXZ1001",
+    "price": 150,
+    "image": "/catalog-images/image334.png"
+  },
+  {
+    "id": 408,
+    "name": "Սալիկի զանցքակալ DTXZ1015",
+    "price": 170,
+    "image": "/catalog-images/image334.png"
+  },
+  {
+    "id": 409,
+    "name": "Սալիկի զանցքակալ DTXZ1002",
+    "price": 180,
+    "image": "/catalog-images/image334.png"
+  },
+  {
+    "id": 410,
+    "name": "Սալիկի կարգավորիչ DTXZ7003",
+    "price": 3100,
+    "image": "/catalog-images/image335.jpg"
+  },
+  {
+    "id": 411,
+    "name": "Սալիկ կտրող սայրի սկավառակ DTCJ2501",
+    "price": 2200,
+    "image": "/catalog-images/image344.jpg"
+  },
+  {
+    "id": 412,
+    "name": "Սալիկ կտրող սայրի սկավառակ DTCJ3501",
+    "price": 3700,
+    "image": "/catalog-images/image333.jpg"
+  },
+  {
+    "id": 413,
+    "name": "Սալիկի կտրող սարքի սայր DTCJ1501",
+    "price": 1400,
+    "image": "/catalog-images/image324.jpg"
+  },
+  {
+    "id": 414,
+    "name": "Սալիկների հավասարեցման սարք DYLLU DTXZ2008",
+    "price": 3300,
+    "image": "/catalog-images/image339.jpg"
+  },
+  {
+    "id": 415,
+    "name": "Ալմաստե սկավառակ 125մմ 5\" TAC2151251",
+    "price": 4000,
+    "image": "/catalog-images/image356.jpg"
+  },
+  {
+    "id": 416,
+    "name": "Գործիքների հավաքածու, 77 կտոր DYLLU DTDT4B77",
+    "price": 31200,
+    "image": "/catalog-images/image349.jpg"
+  },
+  {
+    "id": 417,
+    "name": "ՊՎՔ խողովակների կտրող սարք TOTAL THT53135",
+    "price": 4000,
+    "image": "/catalog-images/image355.png"
+  },
+  {
+    "id": 418,
+    "name": "Պողպատե չափիչ ժապավեն DYLLU DTMT2230",
+    "price": 2000,
+    "image": "/catalog-images/image427.jpg"
+  },
+  {
+    "id": 419,
+    "name": "6 պահեստային տուփերի հավաքածու DYLLU DTTB0603",
+    "price": 6200,
+    "image": "/catalog-images/image417.jpg"
+  },
+  {
+    "id": 420,
+    "name": "Ուժեղացված անկյունագծային կտրող աքցան (կուսաչկա) DYLLU DTPL7607",
+    "price": 2800,
+    "image": "/catalog-images/image330.jpg"
+  },
+  {
+    "id": 421,
+    "name": "Ցանց օդանցքի քառ. փոքր 150*150 (20հատ)",
+    "price": 1000,
+    "image": "/catalog-images/image386.jpg"
+  },
+  {
+    "id": 422,
+    "name": "Սիլիկոնե սոսնձի ձողիկներ (6հատ) TACGT2061",
+    "price": 2200,
+    "image": "/catalog-images/image352.jpg"
+  },
+  {
+    "id": 424,
+    "name": "Ինդիկատոր 140մմ THT291408",
+    "price": 1000,
+    "image": "/catalog-images/image340.jpg"
+  },
+  {
+    "id": 425,
+    "name": "Գունանյութ N 1(դեղին)",
+    "price": 800,
+    "image": "/catalog-images/image387.jpg"
+  },
+  {
+    "id": 428,
+    "name": "Գունանյութ N 4(կապուչինո)",
+    "price": 800,
+    "image": "/catalog-images/image353.jpg"
+  },
+  {
+    "id": 429,
+    "name": "Գունանյութ N 5(դեղձ)",
+    "price": 800,
+    "image": "/catalog-images/image345.png"
+  },
+  {
+    "id": 430,
+    "name": "Գունանյութ N 6(կարմիր)",
+    "price": 800,
+    "image": "/catalog-images/image346.png"
+  },
+  {
+    "id": 431,
+    "name": "Գունանյութ N 7(թրծած կավ)",
+    "price": 800,
+    "image": "/catalog-images/image341.jpg"
+  },
+  {
+    "id": 432,
+    "name": "Գունանյութ N 8(կաթնային շոկոլադ)",
+    "price": 800,
+    "image": "/catalog-images/image350.png"
+  },
+  {
+    "id": 433,
+    "name": "Գունանյութ N 9(վառ դեղին)",
+    "price": 800,
+    "image": "/catalog-images/image404.png"
+  },
+  {
+    "id": 434,
+    "name": "Գունանյութ N 10(դեղնա-շագանակագույն)",
+    "price": 800,
+    "image": "/catalog-images/image347.jpg"
+  },
+  {
+    "id": 435,
+    "name": "Գունանյութ N11(բաց կանաչ)",
+    "price": 800,
+    "image": "/catalog-images/image424.jpg"
+  },
+  {
+    "id": 436,
+    "name": "Գունանյութ N12(լազուր)",
+    "price": 800,
+    "image": "/catalog-images/image445.png"
+  },
+  {
+    "id": 437,
+    "name": "Գունանյութ N13(սև)",
+    "price": 800,
+    "image": "/catalog-images/image351.png"
+  },
+  {
+    "id": 438,
+    "name": "Գունանյութ N15(մանուշակագույն)",
+    "price": 800,
+    "image": "/catalog-images/image357.jpg"
+  },
+  {
+    "id": 439,
+    "name": "Գունանյութ N16(սև շոկոլադ)",
+    "price": 800,
+    "image": "/catalog-images/image361.jpg"
+  },
+  {
+    "id": 440,
+    "name": "Ալյումինե ճկուն խողովակ Ֆ100 2մ",
+    "price": 2300,
+    "image": "/catalog-images/image358.jpg"
+  },
+  {
+    "id": 441,
+    "name": "Ալյումինե ճկուն խողովակ Ֆ110 2մ",
+    "price": 2300,
+    "image": "/catalog-images/image366.jpg"
+  },
+  {
+    "id": 442,
+    "name": "Հարթաչափ 80սմ TMT28016",
+    "price": 6000,
+    "image": "/catalog-images/image395.jpg"
+  },
+  {
+    "id": 443,
+    "name": "Հարթաչափ 100սմ TMT210016",
+    "price": 7300,
+    "image": "/catalog-images/image359.png"
+  },
+  {
+    "id": 444,
+    "name": "Չժանգոտվող ծեփիչ 80մմ THT83806",
+    "price": 2000,
+    "image": "/catalog-images/image363.jpg"
+  },
+  {
+    "id": 445,
+    "name": "Չժանգոտվող ծեփիչ 100մմ THT831006",
+    "price": 2500,
+    "image": "/catalog-images/image406.jpg"
+  },
+  {
+    "id": 446,
+    "name": "Չժանգոտվող ծեփիչ 125մմ THT831256",
+    "price": 2500,
+    "image": "/catalog-images/image371.jpg"
+  },
+  {
+    "id": 447,
+    "name": "Կեռաքիթ աքցան 160մմ THT1466P",
+    "price": 3500,
+    "image": "/catalog-images/image364.jpg"
+  },
+  {
+    "id": 448,
+    "name": "Անվտանգության ակնոց սպիտակ TSP304",
+    "price": 2000,
+    "image": "/catalog-images/image430.jpg"
+  },
+  {
+    "id": 449,
+    "name": "Շպինգալետ Тифлос-3Т-11(цинк) 16798",
+    "price": 600,
+    "image": "/catalog-images/image393.jpg"
+  },
+  {
+    "id": 450,
+    "name": "Բետոն-կոնտակտ 1կգ",
+    "price": 1700,
+    "image": "/catalog-images/image396.jpg"
+  },
+  {
+    "id": 451,
+    "name": "Բետոն-կոնտակտ 3կգ",
+    "price": 3200,
+    "image": "/catalog-images/image408.jpg"
+  },
+  {
+    "id": 452,
+    "name": "Էմուլսիա <<NATURCOLOR>> 1կգ",
+    "price": 1400,
+    "image": "/catalog-images/image369.jpg"
+  },
+  {
+    "id": 453,
+    "name": "Հիդրոիզալյացիա 3կգ",
+    "price": 4000,
+    "image": "/catalog-images/image408.jpg"
+  },
+  {
+    "id": 454,
+    "name": "Հիդրոիզալյացիա 1կգ",
+    "price": 1800,
+    "image": "/catalog-images/image408.jpg"
+  },
+  {
+    "id": 455,
+    "name": "Նախաներկ ԼՅՈՒՔՍ 5լ",
+    "price": 2000,
+    "image": "/catalog-images/image379.jpg"
+  },
+  {
+    "id": 456,
+    "name": "Ներկ ակրիլային NATURCOLOR 15կգ",
+    "price": 8000,
+    "image": "/catalog-images/image419.jpg"
+  },
+  {
+    "id": 457,
+    "name": "Ներկ ակրիլային NATURCOLOR 3կգ",
+    "price": 3300,
+    "image": "/catalog-images/image365.jpg"
+  },
+  {
+    "id": 458,
+    "name": "Ներկ ակրիլային NATURCOLOR 1կգ",
+    "price": 1100,
+    "image": "/catalog-images/image365.jpg"
+  },
+  {
+    "id": 459,
+    "name": "Ներկ ակրիլային NATURCOLOR 5կգ",
+    "price": 4300,
+    "image": "/catalog-images/image375.jpg"
+  },
+  {
+    "id": 460,
+    "name": "Ներկ ակրիլային ԾԻԱԾԱՆ 3կգ",
+    "price": 3000,
+    "image": "/catalog-images/image378.jpg"
+  },
+  {
+    "id": 461,
+    "name": "Ներկ ակրիլային ԾԻԱԾԱՆ 1կգ",
+    "price": 1500,
+    "image": "/catalog-images/image370.jpg"
+  },
+  {
+    "id": 462,
+    "name": "Ներկ էկո լատեքսային NATURCOLOR 3կգ",
+    "price": 3400,
+    "image": "/catalog-images/image377.jpg"
+  },
+  {
+    "id": 463,
+    "name": "Ներկ էկո լատեքսային NATURCOLOR 1կգ",
+    "price": 1500,
+    "image": "/catalog-images/image377.jpg"
+  },
+  {
+    "id": 464,
+    "name": "Ներկ էկո լատեքսային NATURCOLOR 5կգ",
+    "price": 6500,
+    "image": "/catalog-images/image377.jpg"
+  },
+  {
+    "id": 465,
+    "name": "Ներկ լատեքսային NATURCOLOR 1կգ",
+    "price": 1500,
+    "image": "/catalog-images/image368.jpg"
+  },
+  {
+    "id": 466,
+    "name": "Ներկ լատեքսային NATURCOLOR 3կգ",
+    "price": 4000,
+    "image": "/catalog-images/image368.jpg"
+  },
+  {
+    "id": 467,
+    "name": "Ներկ լատեքսային NATURCOLOR 5կգ",
+    "price": 6300,
+    "image": "/catalog-images/image368.jpg"
+  },
+  {
+    "id": 468,
+    "name": "Ներկ ճակատային NATURCOLOR 5կգ",
+    "price": 7400,
+    "image": "/catalog-images/image377.jpg"
+  },
+  {
+    "id": 469,
+    "name": "Ներկ ճակատային NATURCOLOR 3կգ",
+    "price": 5200,
+    "image": "/catalog-images/image377.jpg"
+  },
+  {
+    "id": 470,
+    "name": "Ներկ ճակատային NATURCOLOR 1կգ",
+    "price": 1700,
+    "image": "/catalog-images/image377.jpg"
+  },
+  {
+    "id": 471,
+    "name": "Ալմաստե սկավառակ սալիկ կտրող 115մմ TAC2131151",
+    "price": 6000,
+    "image": "/catalog-images/image457.jpg"
+  },
+  {
+    "id": 472,
+    "name": "Հարթաշուրթ 160մմ THT110606P",
+    "price": 3700,
+    "image": "/catalog-images/image383.jpg"
+  },
+  {
+    "id": 473,
+    "name": "Ներկի գլանաձև խոզանակ 230մմ պոչով",
+    "price": 2500,
+    "image": "/catalog-images/image411.jpg"
+  },
+  {
+    "id": 474,
+    "name": "Պտուտակահան կարճ 2ը 1ում THT250216",
+    "price": 1500,
+    "image": "/catalog-images/image381.jpg"
+  },
+  {
+    "id": 475,
+    "name": "Տրուբա օվալի ֆլանեց 15,3մմ Կրկնվ․",
+    "price": 300,
+    "image": "/catalog-images/image385.jpg"
+  },
+  {
+    "id": 476,
+    "name": "Անկյունային հղկող մեքենա 115մմ 750W TG10711556",
+    "price": 30500,
+    "image": "/catalog-images/image388.jpg"
+  },
+  {
+    "id": 477,
+    "name": "Չժանգոտվող ծեփիչ 300մմ THPUT78300",
+    "price": 4400,
+    "image": "/catalog-images/image498.jpg"
+  },
+  {
+    "id": 478,
+    "name": "Դյուբել փրփրապլաստի Total 10սմ",
+    "price": 50,
+    "image": "/catalog-images/image380.jpg"
+  },
+  {
+    "id": 479,
+    "name": "Վրձինների հավաքածու 3 կտոր THT8450301",
+    "price": 2200,
+    "image": "/catalog-images/image382.jpg"
+  },
+  {
+    "id": 480,
+    "name": "Չափիչ ժապավեն 3*16մմ TMT34316M",
+    "price": 1600,
+    "image": "/catalog-images/image390.jpg"
+  },
+  {
+    "id": 481,
+    "name": "Հղկաթուղթ շերտավոր ցիրկոնե 115մմ P40 TAC641151",
+    "price": 1600,
+    "image": "/catalog-images/image394.jpg"
+  },
+  {
+    "id": 482,
+    "name": "Հղկաթուղթ շերտավոր ցիրկոնե 115մմ P80 TAC641153",
+    "price": 1300,
+    "image": "/catalog-images/image436.jpg"
+  },
+  {
+    "id": 483,
+    "name": "Հղկաթուղթ շերտավոր ցիրկոնե 125մմ P80 TAC641253",
+    "price": 1450,
+    "image": "/catalog-images/image397.jpg"
+  },
+  {
+    "id": 484,
+    "name": "Ներկի գլանաձև խոզանակ 100մմ THT85046",
+    "price": 1000,
+    "image": "/catalog-images/image434.jpg"
+  },
+  {
+    "id": 485,
+    "name": "Գլխիկների հավաքածու 10կտոր 1/4՛՛ 5-14մմ THT1411023",
+    "price": 5900,
+    "image": "/catalog-images/image400.jpg"
+  },
+  {
+    "id": 486,
+    "name": "Գլանաձև խոզանակների հավաքածու 6-ը 1-ում THT811210061",
+    "price": 3800,
+    "image": "/catalog-images/image398.jpg"
+  },
+  {
+    "id": 487,
+    "name": "Ներկի վրձին 25մմ THT840106",
+    "price": 400,
+    "image": "/catalog-images/image399.jpg"
+  },
+  {
+    "id": 488,
+    "name": "Ներկի վրձին 75մմ THT840306",
+    "price": 800,
+    "image": "/catalog-images/image391.jpg"
+  },
+  {
+    "id": 489,
+    "name": "Ներկի վրձին 100մմ THT840406",
+    "price": 1000,
+    "image": "/catalog-images/image413.png"
+  },
+  {
+    "id": 490,
+    "name": "Մետաղ կտրող սկավառակ 115x1,0x22,2մմ TAC2101151",
+    "price": 600,
+    "image": "/catalog-images/image392.jpg"
+  },
+  {
+    "id": 491,
+    "name": "Պահեստային գլանակների հավաքածու 12 հատ THRC560412",
+    "price": 2400,
+    "image": "/catalog-images/image403.jpg"
+  },
+  {
+    "id": 492,
+    "name": "Ներկի գլանաձև խոզանակ 230մմ/18մմ THRHT042302",
+    "price": 2600,
+    "image": "/catalog-images/image428.jpg"
+  },
+  {
+    "id": 493,
+    "name": "Ներկի գլանաձև խոզանակ 230մմ/7մմ THT8594D",
+    "price": 2700,
+    "image": "/catalog-images/image428.jpg"
+  },
+  {
+    "id": 494,
+    "name": "Էլեկտրական նրբասղոցի դանակներ փայտի TJSBT111C",
+    "price": 1000,
+    "image": "/catalog-images/image405.jpg"
+  },
+  {
+    "id": 495,
+    "name": "Սալիկի գայլիկոն 10*90մմ TACG201012",
+    "price": 3800,
+    "image": "/catalog-images/image407.jpg"
+  },
+  {
+    "id": 496,
+    "name": "Նրբասղոցի դանակներ 5հ TJSBT101D",
+    "price": 1800,
+    "image": "/catalog-images/image401.jpg"
+  },
+  {
+    "id": 497,
+    "name": "Բորմեքենայի պարագաներ 25 կտոր TAKB1001",
+    "price": 2000,
+    "image": "/catalog-images/image414.jpg"
+  },
+  {
+    "id": 498,
+    "name": "Ալմաստե սկավառակ 115մմ TAC21111512",
+    "price": 2900,
+    "image": "/catalog-images/image410.jpg"
+  },
+  {
+    "id": 499,
+    "name": "Պտուտակահանների հավաքածու 2 հատ 38մմ DYLLU DTSSB402",
+    "price": 1300,
+    "image": "/catalog-images/image421.png"
+  },
+  {
+    "id": 500,
+    "name": "Պտուտակահանների հավաքածու 6 հատ 38մմ DTSS1206",
+    "price": 2800,
+    "image": "/catalog-images/image415.jpg"
+  },
+  {
+    "id": 501,
+    "name": "Պտուտակահան տափակ 38մմ DYLLU DTSD3961",
+    "price": 500,
+    "image": "/catalog-images/image416.jpg"
+  },
+  {
+    "id": 502,
+    "name": "Պտուտակահանների հավաքածու 10 հատ 38-150մմ DYLLU DTSS2410",
+    "price": 4200,
+    "image": "/catalog-images/image423.jpg"
+  },
+  {
+    "id": 503,
+    "name": "Պտուտակահանների հավաքածու ճշգրիտ 6 հատ 50մմ DYLLU DTSS2B06",
+    "price": 2200,
+    "image": "/catalog-images/image412.jpg"
+  },
+  {
+    "id": 504,
+    "name": "Պտուտակահան՝ 31-ը 1-ում 28մմ DYLLU DTSS1J31",
+    "price": 2800,
+    "image": "/catalog-images/image425.png"
+  },
+  {
+    "id": 505,
+    "name": "Պտուտակահան դիէլեկտրիկ տափակ 75մմ DYLLU DTSD7233",
+    "price": 750,
+    "image": "/catalog-images/image418.jpg"
+  },
+  {
+    "id": 506,
+    "name": "Պտուտակահան դիէլեկտրիկ տափակ 100մմ DYLLU DTSD7244",
+    "price": 850,
+    "image": "/catalog-images/image441.jpg"
+  },
+  {
+    "id": 507,
+    "name": "Պտուտակահան դիէլեկտրիկ տափակ 125մմ DYLLU DTSD7255",
+    "price": 1000,
+    "image": "/catalog-images/image409.jpg"
+  },
+  {
+    "id": 508,
+    "name": "Պտուտակահան դիէլեկտրիկ տափակ 150մմ DYLLU DTSD7266",
+    "price": 1200,
+    "image": "/catalog-images/image426.jpg"
+  },
+  {
+    "id": 509,
+    "name": "Պտուտակահան խաչաձև դիէլեկտրիկ 100մմ DYLLU DTSD7274",
+    "price": 1000,
+    "image": "/catalog-images/image429.jpg"
+  },
+  {
+    "id": 510,
+    "name": "Դանակ ջարդվող սայրով DYLLU DTSK3909 9x80մմ",
+    "price": 600,
+    "image": "/catalog-images/image489.jpg"
+  },
+  {
+    "id": 511,
+    "name": "Դանակ ունիվերսալ 61x19մմ DYLLU DTRSUK19",
+    "price": 1000,
+    "image": "/catalog-images/image420.jpg"
+  },
+  {
+    "id": 512,
+    "name": "Քերիչ պատուհանի 102մմ DYLLU DTGS1618",
+    "price": 800,
+    "image": "/catalog-images/image483.jpg"
+  },
+  {
+    "id": 513,
+    "name": "Մկրատների հավաքածու 140-215մմ 3 հատ DYLLU DTSX4633",
+    "price": 3100,
+    "image": "/catalog-images/image443.jpg"
+  },
+  {
+    "id": 514,
+    "name": "Մկրատների հավաքածու 140-215մմ 3 հատ DYLLU DTSX4603",
+    "price": 3300,
+    "image": "/catalog-images/image437.jpg"
+  },
+  {
+    "id": 515,
+    "name": "Դանակ խոհանոցային 86մմ DYLLU DTKK1135",
+    "price": 650,
+    "image": "/catalog-images/image431.jpg"
+  },
+  {
+    "id": 516,
+    "name": "Սղոց ձեռքի 400մմ DYLLU DTHW1116",
+    "price": 3400,
+    "image": "/catalog-images/image433.jpg"
+  },
+  {
+    "id": 517,
+    "name": "Սղոց ձեռքի 600մմ DYLLU DTHW1124",
+    "price": 3200,
+    "image": "/catalog-images/image452.png"
+  },
+  {
+    "id": 518,
+    "name": "Սղոց ձեռքի 500մմ DYLLU DTHW8G20",
+    "price": 3800,
+    "image": "/catalog-images/image446.jpg"
+  },
+  {
+    "id": 519,
+    "name": "Սղոց ձեռքի 550մմ DYLLU DTHW8G22",
+    "price": 4100,
+    "image": "/catalog-images/image442.jpg"
+  },
+  {
+    "id": 528,
+    "name": "Խողովակի բանալի 200մմ THT170826",
+    "price": 2800,
+    "image": "/catalog-images/image439.jpg"
+  },
+  {
+    "id": 534,
+    "name": "Ջրի ատրճանակ THWS010901",
+    "price": 3000,
+    "image": "/catalog-images/image456.jpg"
+  },
+  {
+    "id": 535,
+    "name": "Թիթեղի մկրատ աջ THT523106",
+    "price": 6000,
+    "image": "/catalog-images/image449.jpg"
+  },
+  {
+    "id": 536,
+    "name": "Խարտոց մետաղի կլոր THT91386",
+    "price": 2500,
+    "image": "/catalog-images/image495.jpg"
+  },
+  {
+    "id": 537,
+    "name": "Խարտոց փայտի տափակ 200մմ THT91586",
+    "price": 2800,
+    "image": "/catalog-images/image454.png"
+  },
+  {
+    "id": 538,
+    "name": "Դռան դիտակ Apecs 6016/50-90-AB 21005",
+    "price": 3300,
+    "image": "/catalog-images/image453.jpg"
+  },
+  {
+    "id": 539,
+    "name": "Բռնակ պատուհանի PO-10 սպիտակ 23170",
+    "price": 1000,
+    "image": "/catalog-images/image461.jpg"
+  },
+  {
+    "id": 540,
+    "name": "Ձեռքի գործիքների հավաքածու 8 կտոր THKTHP90076",
+    "price": 12800,
+    "image": "/catalog-images/image479.jpg"
+  },
+  {
+    "id": 541,
+    "name": "Սեղմիչ 110մմ THT13342",
+    "price": 1000,
+    "image": "/catalog-images/image490.jpg"
+  },
+  {
+    "id": 542,
+    "name": "Կոնեկտորի հավաքածու 5 կտոր THHCS05122",
+    "price": 4000,
+    "image": "/catalog-images/image448.jpg"
+  },
+  {
+    "id": 543,
+    "name": "Կողպեք հեծանիվիApecs PD-82-65CM-CODE 15285",
+    "price": 1900,
+    "image": "/catalog-images/image459.jpg"
+  },
+  {
+    "id": 544,
+    "name": "Փական փոստի Avers CAM-01/20-NI 20590",
+    "price": 1100,
+    "image": "/catalog-images/image474.jpg"
+  },
+  {
+    "id": 545,
+    "name": "Ծխնի ռայալնի Тифлос-788 мм (оцинк.)9440",
+    "price": 1300,
+    "image": "/catalog-images/image451.jpg"
+  },
+  {
+    "id": 546,
+    "name": "Շպինգալետ Apecs FB-01-140-G12455",
+    "price": 1800,
+    "image": "/catalog-images/image455.jpg"
+  },
+  {
+    "id": 547,
+    "name": "Ձեռքի սղոց փոքր 250մմ THMHF1504",
+    "price": 2000,
+    "image": "/catalog-images/image466.jpg"
+  },
+  {
+    "id": 548,
+    "name": "Հեղուկացիր 1լ THSPP1021",
+    "price": 4500,
+    "image": "/catalog-images/image463.jpg"
+  },
+  {
+    "id": 549,
+    "name": "Ստոպեր Code Deco DS-0018-BLM 28855 Կրկնվ․",
+    "price": 1200,
+    "image": "/catalog-images/image511.jpg"
+  },
+  {
+    "id": 550,
+    "name": "Պտուտակահան խաչաձև 75մմ DYLLU DTSD2213",
+    "price": 700,
+    "image": "/catalog-images/image462.jpg"
+  },
+  {
+    "id": 551,
+    "name": "Խաչաձև պտուտակահան 150մմ DYLLU DTSD2236",
+    "price": 1000,
+    "image": "/catalog-images/image460.jpg"
+  },
+  {
+    "id": 552,
+    "name": "Խաչաձև պտուտակահան 200մմ DYLLU DTSD2238",
+    "price": 1150,
+    "image": "/catalog-images/image522.jpg"
+  },
+  {
+    "id": 553,
+    "name": "Պտուտակահան տափակ 75մմ DYLLU DTSD1253",
+    "price": 500,
+    "image": "/catalog-images/image464.jpg"
+  },
+  {
+    "id": 554,
+    "name": "Պտուտակահան տափակ 100մմ DYLLU DTSD1254",
+    "price": 600,
+    "image": "/catalog-images/image465.jpg"
+  },
+  {
+    "id": 555,
+    "name": "Դանակ ջարդվող սայրով 9x80մմ DYLLU DTSK2909",
+    "price": 550,
+    "image": "/catalog-images/image468.jpg"
+  },
+  {
+    "id": 556,
+    "name": "Սղոց ձեռքի 500մմ DYLLU DTHW1120",
+    "price": 3800,
+    "image": "/catalog-images/image485.jpg"
+  },
+  {
+    "id": 557,
+    "name": "Աքցան ատաղձագործի 200մմ DYLLU DTPL9908",
+    "price": 2600,
+    "image": "/catalog-images/image477.jpg"
+  },
+  {
+    "id": 558,
+    "name": "Հեղույսի կտրիչ DYLLU DTBC1908 200մմ",
+    "price": 2500,
+    "image": "/catalog-images/image467.jpg"
+  },
+  {
+    "id": 559,
+    "name": "Սեղմիչ զսպանակավոր 3\" DYLLU DTCP5373",
+    "price": 650,
+    "image": "/catalog-images/image478.jpg"
+  },
+  {
+    "id": 560,
+    "name": "Սեղմիչ զսպանակավոր 6\" DYLLU DTCP5376",
+    "price": 900,
+    "image": "/catalog-images/image471.jpg"
+  },
+  {
+    "id": 561,
+    "name": "Սեղմիչ զսպանակավոր 9\" DYLLU DTCP5379",
+    "price": 1100,
+    "image": "/catalog-images/image526.jpg"
+  },
+  {
+    "id": 562,
+    "name": "Ռետինե, պլաստիկե մուրճ 35մմ DYLLU DTHM7305",
+    "price": 4000,
+    "image": "/catalog-images/image525.jpg"
+  },
+  {
+    "id": 563,
+    "name": "Դուր 250x16x22մմ DYLLU DTCC1301",
+    "price": 2000,
+    "image": "/catalog-images/image516.jpg"
+  },
+  {
+    "id": 564,
+    "name": "Դուր բետոնի 250x16x4մմ DYLLU DTCC1303",
+    "price": 2000,
+    "image": "/catalog-images/image482.jpg"
+  },
+  {
+    "id": 565,
+    "name": "Դուրերի հավաքածու 6-25մմ DYLLU DTWC2204",
+    "price": 6900,
+    "image": "/catalog-images/image503.jpg"
+  },
+  {
+    "id": 566,
+    "name": "Մեխահան-նիգ 450մմ DYLLU DTQB1345",
+    "price": 2900,
+    "image": "/catalog-images/image472.jpg"
+  },
+  {
+    "id": 567,
+    "name": "Բանալի կարգավորվող 150մմ DYLLU DTAW2206",
+    "price": 3500,
+    "image": "/catalog-images/image492.jpg"
+  },
+  {
+    "id": 568,
+    "name": "Բանալի կարգավորվող 200մմ DYLLU DTAW2208",
+    "price": 4200,
+    "image": "/catalog-images/image481.png"
+  },
+  {
+    "id": 569,
+    "name": "Բանալիների հավաքածու վեցանկյուն 9 հատ 1.5-10մմ ւ DYLLU DTHK2291",
+    "price": 3300,
+    "image": "/catalog-images/image476.jpg"
+  },
+  {
+    "id": 570,
+    "name": "Բանալիների հավաքածու աստղաձև 9 հատ T10-T50 TORX DYLLU DTHK3291",
+    "price": 3500,
+    "image": "/catalog-images/image475.jpg"
+  },
+  {
+    "id": 571,
+    "name": "Էլեկտրոնային կշեռք 30կգ DYLLU DTEC1520",
+    "price": 20000,
+    "image": "/catalog-images/image480.jpg"
+  },
+  {
+    "id": 572,
+    "name": "Մեկուսիչ կպչուն ժապավենների",
+    "price": 2400,
+    "image": "/catalog-images/image520.jpg"
+  },
+  {
+    "id": 573,
+    "name": "Ծեփիչ 38մմ DYLLU DTPT1315",
+    "price": 800,
+    "image": "/catalog-images/image488.jpg"
+  },
+  {
+    "id": 574,
+    "name": "Ծեփիչ 63մմ DYLLU DTPT1325",
+    "price": 1000,
+    "image": "/catalog-images/image484.jpg"
+  },
+  {
+    "id": 575,
+    "name": "Սիլիկոնի ատրճանակ 230մմ DYLLU DTCG2309",
+    "price": 2500,
+    "image": "/catalog-images/image469.jpg"
+  },
+  {
+    "id": 576,
+    "name": "Ծայրակալի հավաքածու 100 հատ DYLLU DTTT1B01",
+    "price": 2000,
+    "image": "/catalog-images/image499.jpg"
+  },
+  {
+    "id": 577,
+    "name": "Ծայրակալի հավաքածու խողողակաձև 575 հատ DYLLU DTTT2B01",
+    "price": 2800,
+    "image": "/catalog-images/image470.jpg"
+  },
+  {
+    "id": 578,
+    "name": "Ականջակալ 24դԲ DYLLU DTEM1101",
+    "price": 3500,
+    "image": "/catalog-images/image486.jpg"
+  },
+  {
+    "id": 579,
+    "name": "Սկավառակ ալմաստե խոնավ կտրման համար 115մմ DYLLU DTDC2K02",
+    "price": 1800,
+    "image": "/catalog-images/image519.jpg"
+  },
+  {
+    "id": 580,
+    "name": "Սկավառակ ալմաստե խոնավ կտրման համար 125",
+    "price": 2200,
+    "image": "/catalog-images/image517.jpg"
+  },
+  {
+    "id": 581,
+    "name": "Բիթ հարվածային պտուտակադարձիչի 2 հատ 150մմ",
+    "price": 1600,
+    "image": "/catalog-images/image473.jpg"
+  },
+  {
+    "id": 582,
+    "name": "Նրբասղոց 400Վտ DYLLU DTJS15401",
+    "price": 15000,
+    "image": "/catalog-images/image514.png"
+  },
+  {
+    "id": 583,
+    "name": "Ֆեն տեխնիկական 1800ՎտDYLLU DTHG1514",
+    "price": 12500,
+    "image": "/catalog-images/image509.jpg"
+  },
+  {
+    "id": 584,
+    "name": "Ատրճանակ ներկի օդաճնշական 600սմ³ DYLLU DTGA1504",
+    "price": 8500,
+    "image": "/catalog-images/image518.jpg"
+  },
+  {
+    "id": 585,
+    "name": "Ստեպլեր օդով մեխի 2-ը 1-ում DYLLU DTBN2540",
+    "price": 21300,
+    "image": "/catalog-images/image505.png"
+  },
+  {
+    "id": 586,
+    "name": "Միակցիչ օդաճնշական DYLLU DTQP0950",
+    "price": 1500,
+    "image": "/catalog-images/image487.jpg"
+  },
+  {
+    "id": 587,
+    "name": "Միակցիչ օդաճնշական DYLLU DTQP0970",
+    "price": 1500,
+    "image": "/catalog-images/image502.jpg"
+  },
+  {
+    "id": 588,
+    "name": "Միակցիչների հավաքածու 5 հատ եվրոպականDYLLU DTQP3670",
+    "price": 2400,
+    "image": "/catalog-images/image506.jpg"
+  },
+  {
+    "id": 589,
+    "name": "Ճռիկի հավաքածու 17 կտոր THT121171",
+    "price": 25000,
+    "image": "/catalog-images/image494.jpg"
+  },
+  {
+    "id": 590,
+    "name": "Պտուտակահան գրչաձև 4-ը 1-ում DYLLU DTSS2J04",
+    "price": 800,
+    "image": "/catalog-images/image527.jpg"
+  },
+  {
+    "id": 591,
+    "name": "Մալա 230մմ THT82916",
+    "price": 2400,
+    "image": "/catalog-images/image528.png"
+  },
+  {
+    "id": 592,
+    "name": "Սալիկ կտրող սարքի սայր THT576002B",
+    "price": 2400,
+    "image": "/catalog-images/image497.jpg"
+  },
+  {
+    "id": 593,
+    "name": "Հարվածային պտուտակադարձիչ մարտկոցային 20Վ 62Նմ DYLLU DTCDP6281",
+    "price": 35500,
+    "image": "/catalog-images/image493.png"
+  },
+  {
+    "id": 594,
+    "name": "Գայլիկոնիչ էլեկտրական 400 Վտ DYLLU DTED15401",
+    "price": 15900,
+    "image": "/catalog-images/image496.png"
+  },
+  {
+    "id": 595,
+    "name": "Հակասայթաքուն ժապավեն ՊՎՔ-ից 5մ DYLLU DTPN3152",
+    "price": 1800,
+    "image": "/catalog-images/image513.jpg"
+  },
+  {
+    "id": 596,
+    "name": "Կպչուն սկավառակ փայտ, մետաղ հղկող 225մմ P220 5 հատ DYLLU DTZA5159",
+    "price": 1000,
+    "image": "/catalog-images/image500.jpg"
+  },
+  {
+    "id": 597,
+    "name": "Հղկող սկավառակ՝ կպչուկով DTZA5127",
+    "price": 1000,
+    "image": "/catalog-images/image507.jpg"
+  },
+  {
+    "id": 598,
+    "name": "Հղկող սկավառակ՝ կպչուկով DTZA5153",
+    "price": 1300,
+    "image": "/catalog-images/image504.jpg"
+  },
+  {
+    "id": 599,
+    "name": "Հղկող սկավառակ՝ կպչուկով DTZA5156",
+    "price": 1100,
+    "image": "/catalog-images/image504.jpg"
+  },
+  {
+    "id": 600,
+    "name": "Հարթաչափ ալյումինե DTSL6G200",
+    "price": 9500,
+    "image": "/catalog-images/image523.jpg"
+  },
+  {
+    "id": 601,
+    "name": "Էլեկտրական զոդիչ DYLLU DTEL3616",
+    "price": 2500,
+    "image": "/catalog-images/image512.jpg"
+  },
+  {
+    "id": 602,
+    "name": "Փայտ կտրող սկավառակ DYLLU DTCD1K43",
+    "price": 1700,
+    "image": "/catalog-images/image524.jpg"
+  },
+  {
+    "id": 603,
+    "name": "Քառակուսի միջուկ Apecs 00021244 8x8x160 (B2B)",
+    "price": 600,
+    "image": "/catalog-images/image510.jpg"
+  },
+  {
+    "id": 604,
+    "name": "Միջուկ դռան փականի Fealty 100մմ ալյումին 5 բանալի NP",
+    "price": 2500,
+    "image": "/catalog-images/image515.jpg"
+  },
+  {
+    "id": 605,
+    "name": "Դիտակ Avers 2216/50-90-GRF 00035590",
+    "price": 1500,
+    "image": "/catalog-images/image508.jpg"
+  },
+  {
+    "id": 606,
+    "name": "Բանալի բացվող DYLLU DTPL9622",
+    "price": 4400,
+    "image": "/catalog-images/image521.jpg"
+  }
+]

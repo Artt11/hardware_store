@@ -1,0 +1,174 @@
+/* ==========================================================================
+   LAVNA Pro Storefront — Design System Tokens & Base Primitives
+   Color Ratio: 70% Yellow / 30% Green
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;600;700;800&family=Red+Hat+Display:wght@600;700;800&family=Red+Hat+Mono:wght@500&display=swap');
+
+:root {
+  /* --- 70% Yellow Family (Dominant Surfaces & Navigation) --- */
+  --lavna-yellow-canvas: #FCF8E8;
+  --lavna-yellow-hero: #F5E6AA;
+  --lavna-yellow-soft: #F9E8A2;
+  --lavna-yellow-nav: #F7D864;
+  --lavna-yellow-primary: #F5C000;
+  --lavna-yellow-hover: #E0AE00;
+  --lavna-on-yellow: #1C1C18;
+
+  /* --- 30% Green Family (Structural Anchors & Primary CTAs) --- */
+  --lavna-green-topbar: #3D4E1E;
+  --lavna-green-primary: #445620;
+  --lavna-green-hover: #354418;
+  --lavna-green-dark: #272E0A;
+  --lavna-green-success: #2E6B34;
+  --lavna-on-green: #FFFFFF;
+
+  /* --- Supporting Neutrals (Crisp Product Frames & Legibility) --- */
+  --lavna-surface-card: #FFFFFF;
+  --lavna-surface-image: #F4F1E6;
+  --lavna-surface-subtle: #F7F3E3;
+  --lavna-text-primary: #1C1C18;
+  --lavna-text-muted: #5A5B4E;
+  --lavna-border: #E3DEC7;
+  --lavna-border-strong: #C7C7B9;
+  --lavna-error: #BA1A1A;
+  --lavna-on-error: #FFFFFF;
+
+  /* --- Typography --- */
+  --lavna-font-display: 'Red Hat Display', 'Noto Sans Armenian', sans-serif;
+  --lavna-font-sans: 'Noto Sans Armenian', 'Segoe UI', sans-serif;
+  --lavna-font-mono: 'Red Hat Mono', monospace;
+
+  /* --- Spacing (4px / 8px Rhythm) --- */
+  --lavna-space-xs: 4px;
+  --lavna-space-sm: 8px;
+  --lavna-space-md: 16px;
+  --lavna-space-lg: 24px;
+  --lavna-space-xl: 32px;
+  --lavna-space-section: 48px;
+  --lavna-container-max: 1440px;
+
+  /* --- Radii --- */
+  --lavna-radius-sm: 4px;
+  --lavna-radius-default: 8px;
+  --lavna-radius-md: 12px;
+  --lavna-radius-lg: 16px;
+  --lavna-radius-full: 9999px;
+
+  /* --- Elevation --- */
+  --lavna-shadow-card: 0 1px 3px rgba(39, 46, 10, 0.05);
+  --lavna-shadow-hover: 0 8px 20px rgba(39, 46, 10, 0.09);
+
+  /* --- Motion --- */
+  --lavna-ease-out: 120ms ease-out;
+  --lavna-ease-enter: 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-theme="dark"] {
+  --lavna-yellow-canvas: #14140E;
+  --lavna-yellow-hero: #2B2714;
+  --lavna-yellow-soft: #242112;
+  --lavna-yellow-nav: #2E2914;
+  --lavna-yellow-primary: #F5C000;
+  --lavna-yellow-hover: #FFD233;
+  --lavna-on-yellow: #1C1C18;
+
+  --lavna-green-topbar: #1F280F;
+  --lavna-green-primary: #7B9440;
+  --lavna-green-hover: #8FA852;
+  --lavna-green-dark: #E6EBD0;
+  --lavna-on-green: #14170B;
+
+  --lavna-surface-card: #1D1E16;
+  --lavna-surface-image: #26271D;
+  --lavna-surface-subtle: #21221A;
+  --lavna-text-primary: #F2EFE4;
+  --lavna-text-muted: #B8B6A6;
+  --lavna-border: #3A3B2E;
+  --lavna-border-strong: #4F5140;
+}
+
+/* --- Reusable Layout & Component Primitives --- */
+
+.lavna-container {
+  max-width: var(--lavna-container-max);
+  margin-inline: auto;
+  padding-inline: var(--lavna-space-lg);
+}
+
+.lavna-btn-green {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--lavna-space-sm);
+  background-color: var(--lavna-green-primary);
+  color: var(--lavna-on-green);
+  font-family: var(--lavna-font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: var(--lavna-radius-default);
+  border: none;
+  cursor: pointer;
+  transition: background-color var(--lavna-ease-out), transform var(--lavna-ease-out);
+}
+
+.lavna-btn-green:hover {
+  background-color: var(--lavna-green-hover);
+}
+
+.lavna-btn-yellow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--lavna-space-sm);
+  background-color: var(--lavna-yellow-primary);
+  color: var(--lavna-on-yellow);
+  font-family: var(--lavna-font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: var(--lavna-radius-full);
+  border: none;
+  cursor: pointer;
+  transition: background-color var(--lavna-ease-out);
+}
+
+.lavna-btn-yellow:hover {
+  background-color: var(--lavna-yellow-hover);
+}
+
+.lavna-card {
+  background-color: var(--lavna-surface-card);
+  border: 1px solid var(--lavna-border);
+  border-radius: var(--lavna-radius-md);
+  box-shadow: var(--lavna-shadow-card);
+  transition: box-shadow var(--lavna-ease-out), transform var(--lavna-ease-out);
+}
+
+.lavna-card:hover {
+  box-shadow: var(--lavna-shadow-hover);
+  transform: translateY(-2px);
+}
+
+.lavna-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: var(--lavna-radius-full);
+  font-family: var(--lavna-font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid var(--lavna-border);
+  background-color: var(--lavna-surface-card);
+  color: var(--lavna-text-primary);
+  cursor: pointer;
+  transition: background-color var(--lavna-ease-out), border-color var(--lavna-ease-out);
+}
+
+.lavna-pill.is-active {
+  background-color: var(--lavna-green-primary);
+  border-color: var(--lavna-green-primary);
+  color: var(--lavna-on-green);
+}
