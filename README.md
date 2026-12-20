@@ -39,7 +39,7 @@ Demo accounts (after `--demo-users`): `demo.customer@suro.am` (retail) and
 ```bash
 cd backend && .venv/bin/pytest -q          # unit + integration + concurrency (needs PostgreSQL)
 .venv/bin/ruff check app tests alembic && .venv/bin/mypy app
-cd ../frontend && npm test && npm run typecheck && npm run build
+cd ../frontend && npm test && npm run lint && npm run build
 ```
 
 Integration tests create and drop a throwaway `<POSTGRES_DB>_test` database. Set
